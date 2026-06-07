@@ -1,0 +1,23 @@
+{
+  "features": [
+    "commit_count",
+    "contribution_pct",
+    "active_weeks",
+    "active_ratio"
+  ],
+  "labels": [
+    "ACTIVE",
+    "MODERATE",
+    "INACTIVE"
+  ],
+  "label_description": {
+    "ACTIVE": "Kontributor aktif \u2014 commit banyak dan sering aktif",
+    "MODERATE": "Kontributor sedang \u2014 berkontribusi sesekali",
+    "INACTIVE": "Kontributor tidak aktif \u2014 commit sangat sedikit"
+  },
+  "cv_f1_macro": 0.9997,
+  "cv_f1_std": 0.0005,
+  "data_source": "GitHub API \u2014 data nyata dari 224 repo aktif",
+  "n_contributors": 3800,
+  "n_repos": 224
+}

@@ -1,0 +1,561 @@
+full_name,owner,name,stars,forks,open_issues,description,license,pushed_at,created_at,has_wiki,size,candidate_label
+DevOps-Represent/kubernetes-101,DevOps-Represent,kubernetes-101,16,13,2,A 101 on how to deploy applications to Kubernetes,Creative Commons Zero v1.0 Universal,2022-06-30 23:55:45+00:00,2019-06-11T09:30:52Z,True,4165,INACTIVE
+haddadzineddine/TypeScript-Fundamentals-in-One-Place,haddadzineddine,TypeScript-Fundamentals-in-One-Place,25,1,0,All TypeScript Fundamentals in One Place,,2022-06-30 23:49:17+00:00,2022-06-16T17:54:17Z,True,49,INACTIVE
+mattegab/review-apps-aws,mattegab,review-apps-aws,18,1,0,Preview Environments per Pull Request in AWS App Runner with GitHub Actions,MIT License,2022-06-30 23:35:33+00:00,2022-06-30T01:14:53Z,True,509,INACTIVE
+DIR-LAB/VCSR,DIR-LAB,VCSR,13,5,0,"Official code of our work, VCSR: Mutable CSR Graph Format Using Vertex-Centric Packed Memory Array [CCGrid 2022].",MIT License,2022-06-30 23:34:39+00:00,2022-03-10T21:44:11Z,True,4045,INACTIVE
+kafri8889/Musicompose,kafri8889,Musicompose,26,1,0,Music player made with Jetpack Compose,,2022-06-30 23:29:17+00:00,2021-12-21T10:21:34Z,True,8268,INACTIVE
+iHeartGraph/Illuminati,iHeartGraph,Illuminati,18,5,0,,,2022-06-30 23:27:35+00:00,2022-03-02T13:47:24Z,True,4179,INACTIVE
+umegbewe/linux-kernel-development,umegbewe,linux-kernel-development,17,2,0,Preparing to develop for the Linux Kernel,MIT License,2022-06-30 23:21:06+00:00,2021-08-12T19:30:12Z,True,35,INACTIVE
+karlnicoll/lily58_case,karlnicoll,lily58_case,10,0,0,A 3D printable tenting case for the Lily58 keyboard.,Other,2022-06-30 22:57:14+00:00,2022-06-29T22:42:23Z,False,1325,INACTIVE
+fccm/glMLite,fccm,glMLite,20,2,2,OCaml bindings for OpenGL,MIT License,2022-06-30 22:55:22+00:00,2013-08-31T13:29:56Z,True,983,INACTIVE
+Jakarta-EE-Petclinic/petclinic-javaee7,Jakarta-EE-Petclinic,petclinic-javaee7,37,94,4,Java EE 7 Petclinic,GNU General Public License v2.0,2022-06-30 22:52:54+00:00,2014-01-09T21:21:37Z,True,1369,INACTIVE
+kailinr/cyanide,kailinr,cyanide,19,5,0,"Toxic ERC20 Contracts (Salmonella Derivative), Sandwich Bot, and Trading Frontend",,2022-06-30 22:52:20+00:00,2022-06-06T11:13:46Z,True,3488,INACTIVE
+MIPT-tex/Differential-equations,MIPT-tex,Differential-equations,12,0,1,,Other,2022-06-30 22:45:31+00:00,2022-01-28T13:28:56Z,True,30137,INACTIVE
+oncarapp/stylis-px2rem-plugin,oncarapp,stylis-px2rem-plugin,16,0,1,A Stylis 4.x plugin that translates pixel units to rem units,MIT License,2022-06-30 22:45:17+00:00,2022-06-29T20:14:01Z,True,158,INACTIVE
+daddywolf/spain-visa-monitor-cloudflare-bypass,daddywolf,spain-visa-monitor-cloudflare-bypass,12,4,1,,,2022-06-30 22:41:28+00:00,2022-06-12T01:44:48Z,True,677,INACTIVE
+slyautomation/httpplug,slyautomation,httpplug,10,5,0,create a localhost http server for old school runescape which saves data to a http server port 8080.,,2022-06-30 22:40:39+00:00,2022-06-30T22:40:11Z,True,8,INACTIVE
+gleorepo/Plate-Mounted-Switch-Blocker,gleorepo,Plate-Mounted-Switch-Blocker,13,2,0,A Plate-Mounted Switch Blocker for Mx Keybords,,2022-06-30 22:37:55+00:00,2022-01-09T21:07:23Z,True,1800,INACTIVE
+jia-kai/eevbnn,jia-kai,eevbnn,13,3,0,Code for the NeurIPS 2020 paper Efficient Exact Verification of Binarized Neural Networks,,2022-06-30 22:37:35+00:00,2020-10-10T11:25:56Z,False,283,INACTIVE
+xinnad/WebGcs,xinnad,WebGcs,18,12,0,A very simple web based ground control station,,2022-06-30 22:36:51+00:00,2022-06-23T02:44:26Z,True,2495,INACTIVE
+sasjs/viyatoken,sasjs,viyatoken,11,1,2,"SASjs web app for generating a Viya client, secret and access token ",,2022-06-30 22:34:39+00:00,2020-07-30T18:06:10Z,True,10817,INACTIVE
+cdxntchou/IndexMapTerrain,cdxntchou,IndexMapTerrain,22,1,0,"Index map based terrain rendering and painting, with per-sample 3D projection, rotation, and weight",,2022-06-30 22:22:54+00:00,2018-12-20T01:30:03Z,True,275367,INACTIVE
+Mockonaa/SakuraOS,Mockonaa,SakuraOS,10,0,0,SakuraOS is an Operating System for the Numworks Calculator,MIT License,2022-06-30 22:21:11+00:00,2021-09-28T19:07:42Z,True,615,INACTIVE
+Olsthoorn/TransientGroundwaterFlow,Olsthoorn,TransientGroundwaterFlow,25,11,1,"Transient Groundwater Flow Short Course (Module 3 at UNESCO-IHE, Delft, Netherlands)",GNU General Public License v3.0,2022-06-30 22:17:58+00:00,2016-12-20T15:06:22Z,True,357494,INACTIVE
+stoically/webextensions-jsdom,stoically,webextensions-jsdom,19,4,0,"Load popup, sidebar and background with JSDOM based on the manifest.json for testing purposes",Mozilla Public License 2.0,2022-06-30 22:15:33+00:00,2018-03-03T01:08:26Z,True,172,INACTIVE
+mmahdavian/semantic_visual_teach_repeat,mmahdavian,semantic_visual_teach_repeat,14,2,3,This is a robotic package for an algorithm for visual teach and repeat,"BSD 3-Clause ""New"" or ""Revised"" License",2022-06-30 21:58:04+00:00,2021-08-06T19:08:29Z,True,68,INACTIVE
+Phygon/bmxlib-bmx,Phygon,bmxlib-bmx,11,4,0,Inofficial mirror of https://sourceforge.net/p/bmxlib/bmx,"BSD 3-Clause ""New"" or ""Revised"" License",2022-06-30 21:50:05+00:00,2018-03-27T09:47:58Z,False,3227,INACTIVE
+ElTioAndresCabezas/resumen-iic1253,ElTioAndresCabezas,resumen-iic1253,22,1,0,Resumen de Matemáticas Discretas,,2022-06-30 21:42:49+00:00,2022-03-16T00:38:09Z,True,22645,INACTIVE
+tjs-w/go-proto-stomp,tjs-w,go-proto-stomp,12,1,0,STOMP Protocol Client/Broker Implementation (with interactive CLI),MIT License,2022-06-30 21:34:10+00:00,2022-05-28T07:37:40Z,True,676,INACTIVE
+Tim-ats-d/Postem-markup,Tim-ats-d,Postem-markup,22,1,0,Fast and easy notes taking oriented markup language.,GNU General Public License v3.0,2022-06-30 21:31:27+00:00,2021-09-23T06:13:15Z,True,438,INACTIVE
+Markjwilkins/Understat,Markjwilkins,Understat,10,1,0,Working with Understat data primarily with the UnderstatR package,,2022-06-30 21:28:15+00:00,2020-12-21T18:01:49Z,True,24667,INACTIVE
+jupitern/table,jupitern,table,23,8,1,a fluent HTML table generation with PHP. Framework agnostic,,2022-06-30 21:22:22+00:00,2015-01-21T14:55:58Z,True,55,INACTIVE
+skezle/owl,skezle,owl,16,0,1,,,2022-06-30 21:18:54+00:00,2021-12-03T10:43:54Z,True,43,INACTIVE
+cavanosa/microservices-tutorial,cavanosa,microservices-tutorial,25,32,0,spring boot microservices tutorial,,2022-06-30 21:18:29+00:00,2021-08-22T12:38:22Z,True,99,INACTIVE
+mwpenny/GameDroid,mwpenny,GameDroid,49,6,0,A GameBoy emulator for Android,GNU General Public License v2.0,2022-06-30 21:16:33+00:00,2016-12-06T16:10:44Z,False,5871,INACTIVE
+thomasverelst/awesome-dynamic-conditional-networks-cv,thomasverelst,awesome-dynamic-conditional-networks-cv,44,4,1,"Overview of conditional computution and dynamic CNNs for computer vision, with a focus on reducing computational complexity",,2022-06-30 21:15:32+00:00,2020-11-01T13:31:27Z,True,75,INACTIVE
+AdamDybcio/MovieApp,AdamDybcio,MovieApp,14,3,0,"A simple application connected with API (The Movie Database), related to movies. Application created using BLoC pattern and RxDart",,2022-06-30 21:00:10+00:00,2022-06-30T14:15:30Z,True,673,INACTIVE
+sinkaroid/cabul,sinkaroid,cabul,58,12,0,Subreddit API but proxied and NSFW only..,MIT License,2022-06-30 23:53:45+00:00,2021-03-24T21:10:50Z,True,201,INACTIVE
+willfindlay/bpfcontain-rs,willfindlay,bpfcontain-rs,59,12,7,BPFContain is a container security daemon for GNU/Linux leveraging the power and safety of eBPF and Rust.,GNU General Public License v2.0,2022-06-30 23:49:18+00:00,2020-12-29T15:08:39Z,True,1544,INACTIVE
+janert/d3-for-the-impatient,janert,d3-for-the-impatient,128,49,2,"Examples and code for the book ""D3 for the Impatient""",,2022-06-30 23:47:12+00:00,2019-04-17T22:34:46Z,True,288,INACTIVE
+mercari/go-grpc-interceptor,mercari,go-grpc-interceptor,125,37,2,gRPC server insterceptor for golang,MIT License,2022-06-30 23:19:20+00:00,2016-09-08T08:04:10Z,True,20,INACTIVE
+splix/polkaj,splix,polkaj,63,56,34,Library to access and build for Polkadot using Java,Apache License 2.0,2022-06-30 23:18:55+00:00,2020-05-05T01:53:50Z,True,712,INACTIVE
+ricerati/proxy-checker-python,ricerati,proxy-checker-python,57,22,5,Proxy checker in Python,MIT License,2022-06-30 23:18:33+00:00,2019-12-28T20:02:45Z,True,21,INACTIVE
+rode/rode,rode,rode,51,10,18,Rode facilitates Automated Governance in your software supply chain. This repository contains the rode API which is the primary interface between the rode UI or rode Collectors and metadata storage in Grafeas. The rode API provides functions for metadata search and storage as well as policy creation and evaluation. ,Apache License 2.0,2022-06-30 23:08:21+00:00,2020-11-02T21:27:04Z,True,944,INACTIVE
+lepture/safe,lepture,safe,62,11,1,Is your password safe?,"BSD 3-Clause ""New"" or ""Revised"" License",2022-06-30 22:28:30+00:00,2014-07-22T10:03:47Z,True,224,INACTIVE
+potats0/CasExp,potats0,CasExp,58,10,5,Apereo CAS exploit tool,,2022-06-30 21:59:03+00:00,2020-07-31T09:30:53Z,True,29,INACTIVE
+r7kamura/gialog,r7kamura,gialog,59,1,1,Blog template to use GitHub Issues as article editor.,MIT License,2022-06-30 21:48:03+00:00,2022-05-01T07:23:50Z,False,521,INACTIVE
+RyanMallon/TheLostVikingsTools,RyanMallon,TheLostVikingsTools,79,16,4,Reverse Engineered Tools/Library for the DOS game The Lost Vikings ,Creative Commons Zero v1.0 Universal,2022-06-30 21:43:22+00:00,2016-11-13T08:33:37Z,True,172,INACTIVE
+0styx0/abbreinder.nvim,0styx0,abbreinder.nvim,91,1,0,Abbreviation reminder plugin for Neovim 0.5+,GNU General Public License v3.0,2022-06-30 21:38:44+00:00,2021-07-11T15:12:08Z,True,119,INACTIVE
+dineshreddy91/WALT,dineshreddy91,WALT,59,8,3,[CVPR 2022] WALT: Watch And Learn 2D amodal representation from Time-lapse imagery,MIT License,2022-06-30 21:35:42+00:00,2022-06-11T21:57:57Z,True,7551,INACTIVE
+shuding/berlin-apartments,shuding,berlin-apartments,71,4,0,Information of apartments in Berlin for digital nomads.,MIT License,2022-06-30 21:27:48+00:00,2021-10-09T13:32:44Z,False,3,INACTIVE
+abbeycode/UnzipKit,abbeycode,UnzipKit,85,21,7,An Objective-C zlib wrapper for compressing and decompressing ZIP files,"BSD 2-Clause ""Simplified"" License",2022-06-30 21:24:55+00:00,2014-12-16T17:28:53Z,True,1996,INACTIVE
+wargio/fufluns,wargio,fufluns,79,10,2,Easy to use APK/IPA Mobile App Inspector,GNU General Public License v3.0,2022-06-30 20:59:47+00:00,2019-11-13T15:43:13Z,True,123,INACTIVE
+mangpo/greenthumb,mangpo,greenthumb,91,8,2,,Other,2022-06-30 20:55:43+00:00,2014-02-21T01:52:55Z,True,1657,INACTIVE
+benjamin-hodgson/Contexts,benjamin-hodgson,Contexts,54,6,5,Descriptive testing for Python,MIT License,2022-06-30 20:52:53+00:00,2013-09-30T22:15:19Z,True,979,INACTIVE
+ethz-asl/cuckoo_time_translator,ethz-asl,cuckoo_time_translator,94,22,3,algorithms for synchronizing clocks ,Other,2022-06-30 20:47:22+00:00,2017-03-07T18:07:26Z,True,160,INACTIVE
+wasteCleaner/frontend-system-design-framework,wasteCleaner,frontend-system-design-framework,61,4,0,,,2022-06-30 20:25:07+00:00,2022-05-28T10:19:00Z,True,197,INACTIVE
+hyperlinq/hyperlinq,hyperlinq,hyperlinq,182,14,4,Terse C# HTML Generation Library,,2022-06-30 20:04:14+00:00,2013-07-28T22:51:02Z,True,2702,INACTIVE
+Code52/jibbr,Code52,jibbr,67,27,27,A Jabbr bot designed for collaborative projects,,2022-06-30 19:54:15+00:00,2012-01-09T05:55:50Z,True,7752,INACTIVE
+aliostad/PerfIt,aliostad,PerfIt,121,34,0,Performance Monitoring and instrumentation for .NET (4.52+ and Core),MIT License,2022-06-30 19:53:59+00:00,2013-03-30T16:42:01Z,True,2622,INACTIVE
+alexjamesbrown/JoeBlogs,alexjamesbrown,JoeBlogs,53,38,40,Wordpress / Metaweblog API Wrapper,,2022-06-30 19:53:21+00:00,2011-04-07T17:41:09Z,True,6085,INACTIVE
+owin/museum-piece-gate,owin,museum-piece-gate,87,11,24,Utilities for working with OWIN,Apache License 2.0,2022-06-30 19:51:56+00:00,2010-12-07T20:13:06Z,False,12184,INACTIVE
+aliostad/BeeHive,aliostad,BeeHive,131,25,0,A Reactive Cloud Actor library/mini-framework for .NET 4.5.2+ or .NET Standard 2.0+,MIT License,2022-06-30 19:46:33+00:00,2014-01-25T08:39:07Z,True,1431,INACTIVE
+6vr/Bug-Bounty-Tips,6vr,Bug-Bounty-Tips,153,32,0," A collection of notes, checklists, writeups on bug bounty hunting and web application security. ",,2022-06-30 19:44:06+00:00,2022-06-30T19:22:23Z,True,102,INACTIVE
+simonw/dbf-to-sqlite,simonw,dbf-to-sqlite,60,17,5,"CLI tool for converting DBF files (dBase, FoxPro etc) to SQLite",Apache License 2.0,2022-06-30 19:34:07+00:00,2019-01-31T06:30:46Z,True,8,INACTIVE
+oliverfindl/vue-svg-inline-loader,oliverfindl,vue-svg-inline-loader,124,18,5,Webpack loader used for inline replacement of SVG images with actual content of SVG files in Vue projects.,MIT License,2022-06-30 19:16:54+00:00,2018-03-18T11:26:41Z,True,569,INACTIVE
+0xKitsune/EVM-Gas-Optimizations,0xKitsune,EVM-Gas-Optimizations,95,3,0,A collection of gas optimizations for the EVM.,,2022-06-30 19:12:13+00:00,2022-03-27T14:25:49Z,True,49,INACTIVE
+yuqingd/sim2real2sim_rad,yuqingd,sim2real2sim_rad,58,12,1,,,2022-06-30 18:38:23+00:00,2020-09-03T22:22:51Z,True,63736,INACTIVE
+qiskit-community/qiskit-ignis,qiskit-community,qiskit-ignis,169,158,49,"Ignis (deprecated) provides tools for quantum hardware verification, noise characterization, and error correction.",Apache License 2.0,2022-06-30 18:28:46+00:00,2018-12-11T01:53:00Z,False,9626,INACTIVE
+adriandelgg/create-ether-dapp,adriandelgg,create-ether-dapp,104,21,0,"A template for building Full-Stack Blockchain Dapps using Next.js (React), TypeScript, Tailwind CSS, Hardhat, Solidity, and many more!",MIT License,2022-06-30 18:18:28+00:00,2021-09-12T17:39:43Z,True,38701,INACTIVE
+ton-blockchain/payment-channels,ton-blockchain,payment-channels,64,14,1,Payment channels smart contracts,,2022-06-30 18:18:02+00:00,2022-06-29T20:13:56Z,True,144,INACTIVE
+newrelic/c-sdk,newrelic,c-sdk,57,37,14,New Relic C SDK,Apache License 2.0,2022-06-30 17:58:48+00:00,2019-03-26T19:06:29Z,True,5343,INACTIVE
+skycrapers/TecoGAN-PyTorch,skycrapers,TecoGAN-PyTorch,246,47,9,A PyTorch Reimplementation of TecoGAN: Temporally Coherent GAN for Video Super-Resolution,Apache License 2.0,2022-06-30 23:45:11+00:00,2020-09-30T14:45:30Z,True,17431,INACTIVE
+martinkirsche/wired-logic,martinkirsche,wired-logic,684,14,0,Wired Logic - a pixel based logic simulator,MIT License,2022-06-30 21:43:07+00:00,2016-01-31T09:51:02Z,True,774,INACTIVE
+CeON/CERMINE,CeON,CERMINE,512,99,50,Content ExtRactor and MINEr,GNU Affero General Public License v3.0,2022-06-30 20:12:51+00:00,2012-10-08T10:56:14Z,True,244653,INACTIVE
+config-r/config-r,config-r,config-r,426,45,22,Write your .NET configuration files in C#,MIT License,2022-06-30 20:06:53+00:00,2013-06-15T17:39:29Z,True,3678,INACTIVE
+aliostad/SuperBenchmarker,aliostad,SuperBenchmarker,581,71,3,Apache Benchmark (ab.exe) on steroids,MIT License,2022-06-30 19:59:17+00:00,2013-05-02T15:26:56Z,True,13414,INACTIVE
+OmniSharp/omnisharp-server,OmniSharp,omnisharp-server,384,95,53,HTTP wrapper around NRefactory allowing C# editor plugins to be written in any language.,MIT License,2022-06-30 19:59:07+00:00,2013-05-20T18:38:03Z,True,14623,INACTIVE
+FORTH-ModelBasedTracker/PyOpenPose,FORTH-ModelBasedTracker,PyOpenPose,289,78,3,Python bindings for the Openpose library,"BSD 3-Clause ""New"" or ""Revised"" License",2022-06-30 17:23:25+00:00,2017-08-03T12:18:37Z,True,1404,INACTIVE
+ForeignGods/Sorting-Algorithms-Blender,ForeignGods,Sorting-Algorithms-Blender,653,26,0,Sorting algorithms visualized using the Blender Python API.,GNU General Public License v3.0,2022-06-30 16:24:16+00:00,2022-05-03T19:44:01Z,True,42377,INACTIVE
+Unity-Technologies/arfoundation-demos,Unity-Technologies,arfoundation-demos,524,137,6,AR Foundation demo projects,Other,2022-06-30 16:23:23+00:00,2020-03-03T23:48:12Z,True,91883,INACTIVE
+trentsartain/Neural-Network,trentsartain,Neural-Network,282,70,0,This is a configurable Neural Network written in C#.  The Network functionality is completely decoupled from the UI and can be ported to any project.  You can also export and import fully trained networks and datasets.,MIT License,2022-06-30 15:51:50+00:00,2015-07-18T17:38:46Z,True,130,INACTIVE
+alexmercerind/youtube-search-python,alexmercerind,youtube-search-python,807,207,5,"🔎 Search for YouTube videos, channels & playlists. Get 🎞 video &  📑 playlist info using link. Get search suggestions. WITHOUT YouTube Data API v3.",MIT License,2022-06-30 15:39:29+00:00,2020-04-05T07:49:05Z,False,8690,INACTIVE
+m0ngr31/kanzi,m0ngr31,kanzi,429,139,17,Alexa skill for controlling Kodi,MIT License,2022-06-30 15:12:20+00:00,2016-01-01T21:42:39Z,True,1266,INACTIVE
+shenuiuin/LXD_GPU_SERVER,shenuiuin,LXD_GPU_SERVER,427,66,18,实验室GPU服务器的LXD虚拟化,,2022-06-30 14:58:28+00:00,2019-02-23T12:21:20Z,True,9682,INACTIVE
+jamielinux/bashmount,jamielinux,bashmount,280,30,11,Tool to mount and unmount removable media from the command-line,GNU General Public License v2.0,2022-06-30 14:48:24+00:00,2013-06-21T15:25:52Z,False,506,INACTIVE
+zhangchenxu528/FACIAL,zhangchenxu528,FACIAL,383,84,32,"FACIAL: Synthesizing Dynamic Talking Face With Implicit Attribute Learning. ICCV, 2021.",GNU Affero General Public License v3.0,2022-06-30 14:37:29+00:00,2021-10-11T05:02:28Z,True,9681,INACTIVE
+Programming-With-Love/.github,Programming-With-Love,.github,276,15,16,:hamburger: :heart: :moneybag: :zap: 用爱发电 (Programming With Love) 开源技术爱好者组织 | :sparkles: 组织简介 | :construction_worker: 所有成员及架构 | :penguin: 文明守则-开源精神 | :heavy_plus_sign: 加入我们 | 项目转入 :arrow_down: && 转出 :arrow_up:,,2022-06-30 14:34:46+00:00,2019-10-09T01:36:18Z,True,19038,INACTIVE
+robert/wavefunction-collapse,robert,wavefunction-collapse,309,43,2,The Wavefunction Collapse Algorithm explained very clearly,The Unlicense,2022-06-30 14:16:37+00:00,2018-12-17T21:46:42Z,True,101,INACTIVE
+fugue/fregot,fugue,fregot,233,10,10,Fugue Rego Toolkit,Apache License 2.0,2022-06-30 13:38:28+00:00,2019-02-10T12:48:49Z,False,2372,INACTIVE
+facebookresearch/ContrastiveSceneContexts,facebookresearch,ContrastiveSceneContexts,238,27,12,"Code for CVPR 2021 oral paper ""Exploring Data-Efficient 3D Scene Understanding with Contrastive Scene Contexts""",MIT License,2022-06-30 13:36:57+00:00,2021-04-27T22:55:26Z,False,2835,INACTIVE
+linsa-io/safari-extensions,linsa-io,safari-extensions,386,15,2,Awesome Safari extensions ,,2022-06-30 13:36:21+00:00,2017-07-31T18:27:23Z,True,70,INACTIVE
+angular/dgeni,angular,dgeni,770,65,21,"Flexible JavaScript documentation generator used by AngularJS, Protractor and other JS projects",MIT License,2022-06-30 12:58:01+00:00,2014-01-13T21:12:13Z,True,4977,INACTIVE
+NextronSystems/ransomware-simulator,NextronSystems,ransomware-simulator,476,58,1,Ransomware simulator written in Golang,MIT License,2022-06-30 12:45:56+00:00,2022-04-05T12:21:28Z,True,207,INACTIVE
+fun-cqrs/fun-cqrs,fun-cqrs,fun-cqrs,333,46,7,Fun.CQRS is a Scala CQRS/ES framework. It provides the basic blocks to build event driven aggregates with Event Sourcing.,Other,2022-06-30 12:32:27+00:00,2015-09-20T22:35:49Z,False,1120,INACTIVE
+Youlor/unpacker,Youlor,unpacker,786,244,1,基于ART主动调用的脱壳机,,2022-06-30 10:53:26+00:00,2020-05-10T10:05:48Z,True,4758,INACTIVE
+forrestchang/programmer-soft-skills,forrestchang,programmer-soft-skills,479,38,1,程序员的软技能,,2022-06-30 10:14:04+00:00,2022-06-24T08:50:56Z,True,6625,INACTIVE
+deboyblog/vue-wechat-title,deboyblog,vue-wechat-title,368,51,2,为Vuejs设计的动态设置微信网页中标题的指令,MIT License,2022-06-30 09:57:56+00:00,2017-01-04T10:05:23Z,True,26,INACTIVE
+siralam/LoopingViewPager,siralam,LoopingViewPager,524,62,9,"A ViewPager and PagerAdapter combination that support auto scroll, infinite loop and page indicators.",,2022-06-30 08:51:37+00:00,2017-12-19T09:01:42Z,True,4775,INACTIVE
+lisijie/webcron,lisijie,webcron,960,381,35,定时任务管理器,,2022-06-30 08:34:18+00:00,2015-12-24T01:56:30Z,True,4567,INACTIVE
+docker/libkv,docker,libkv,851,204,81,Distributed key/value store abstraction library,Apache License 2.0,2022-06-30 08:18:43+00:00,2015-06-08T21:14:03Z,True,320,INACTIVE
+tfzhou/ProtoSeg,tfzhou,ProtoSeg,389,43,15,CVPR2022 (Oral) - Rethinking Semantic Segmentation: A Prototype View,MIT License,2022-06-30 07:54:12+00:00,2022-03-12T10:11:22Z,True,2000,INACTIVE
+corneliusweig/konfig,corneliusweig,konfig,388,23,9,"konfig helps to merge, split or import kubeconfig files",Apache License 2.0,2022-06-30 06:25:55+00:00,2019-03-30T21:38:13Z,False,64,INACTIVE
+cientgu/VQ-Diffusion,cientgu,VQ-Diffusion,486,43,17,,MIT License,2022-06-30 05:57:45+00:00,2022-01-11T09:04:42Z,True,2494,INACTIVE
+usdivad/mesing,usdivad,mesing,402,16,1,JavaScript singing synthesis library,,2022-06-30 05:12:48+00:00,2015-10-12T22:08:40Z,True,1903,INACTIVE
+zxd1994/vt-debuuger,zxd1994,vt-debuuger,357,165,7,a debugger use vt technology,GNU General Public License v3.0,2022-06-30 03:39:38+00:00,2022-02-27T03:27:11Z,True,15033,INACTIVE
+status-base/statusbase-nuxt,status-base,statusbase-nuxt,227,18,2,"A modern, zero-dependency uptime monitoring tool & status page based on GitHub Actions & Nuxt Content v2.",MIT License,2022-06-30 02:43:38+00:00,2022-05-25T05:51:39Z,True,702,INACTIVE
+PhamBaTho/BTNavigationDropdownMenu,PhamBaTho,BTNavigationDropdownMenu,2672,408,59,"The elegant yet functional dropdown menu, written in Swift, appears underneath the navigation bar to display a list of defined items when a user clicks on the navigation title.",MIT License,2022-06-30 11:35:36+00:00,2015-07-07T13:29:42Z,True,2897,INACTIVE
+jiesutd/NCRFpp,jiesutd,NCRFpp,1897,440,12,"NCRF++, a Neural Sequence Labeling Toolkit. Easy use to any sequence labeling tasks (e.g. NER, POS, Segmentation). It includes character LSTM/CNN, word LSTM/CNN and softmax/CRF components. ",Apache License 2.0,2022-06-30 09:54:21+00:00,2017-12-06T09:04:43Z,True,7125,INACTIVE
+arialdomartini/oh-my-git,arialdomartini,oh-my-git,3710,279,56,An opinionated git prompt for bash and zsh,MIT License,2022-06-30 09:34:39+00:00,2013-08-20T13:52:00Z,True,144,INACTIVE
+typelift/Swiftz,typelift,Swiftz,3321,229,12,Functional programming in Swift,"BSD 3-Clause ""New"" or ""Revised"" License",2022-06-30 07:38:54+00:00,2014-06-02T23:42:15Z,False,1566,INACTIVE
+google/santa-tracker-android,google,santa-tracker-android,2066,395,21,Ho Ho Ho,Other,2022-06-30 06:38:28+00:00,2015-03-23T23:58:50Z,False,149461,INACTIVE
+jackschaedler/circles-sines-signals,jackschaedler,circles-sines-signals,1031,87,12,A Compact Primer on Digital Signal Processing,,2022-06-30 05:48:47+00:00,2015-02-15T16:52:33Z,True,1379,INACTIVE
+google/log4jscanner,google,log4jscanner,1565,115,7,A log4j vulnerability filesystem scanner and Go package for analyzing JAR files.,Apache License 2.0,2022-06-30 03:03:00+00:00,2021-12-28T18:06:53Z,False,25162,INACTIVE
+bin456789/Unblock163MusicClient-Xposed,bin456789,Unblock163MusicClient-Xposed,2517,253,126,Unblock 163 Cloud Music Android client through Xposed.,,2022-06-30 01:13:33+00:00,2016-01-14T11:22:46Z,True,500,INACTIVE
+pkhungurn/talking-head-anime-demo,pkhungurn,talking-head-anime-demo,2028,285,7,"Demo for the ""Talking Head Anime from a Single Image.""",MIT License,2022-06-29 20:27:14+00:00,2019-12-27T11:45:52Z,True,380,INACTIVE
+pkhungurn/talking-head-anime-2-demo,pkhungurn,talking-head-anime-2-demo,1155,151,11,Demo programs for the Talking Head Anime from a Single Image 2: More Expressive project.,MIT License,2022-06-29 20:26:56+00:00,2021-03-02T16:14:39Z,True,1404,INACTIVE
+mesos/chronos,mesos,chronos,4383,521,232,Fault tolerant job scheduler for Mesos which handles dependencies and ISO8601 based schedules,Apache License 2.0,2022-06-29 19:43:36+00:00,2013-02-13T22:59:14Z,False,7481,INACTIVE
+zhangxd1989/springboot-dubbox,zhangxd1989,springboot-dubbox,1019,573,18,基于Spring-boot和dubbox的API接口和后台管理系统,,2022-06-29 19:31:59+00:00,2017-02-10T10:28:20Z,True,129,INACTIVE
+microsoft/botframework-solutions,microsoft,botframework-solutions,1058,520,0,Welcome to the Bot Framework Solutions repository which is the home for a set of templates and solutions to help build advanced conversational experiences using Azure Bot Service and Bot Framework. Microsoft Bot Framework is a comprehensive framework for building enterprise-grade conversational AI experiences.,MIT License,2022-06-29 19:22:51+00:00,2018-08-24T10:48:52Z,True,148322,INACTIVE
+tuguangquan/mybatis,tuguangquan,mybatis,4768,2356,19,mybatis源码中文注释,Apache License 2.0,2022-06-29 19:21:35+00:00,2014-11-03T04:51:06Z,True,50815,INACTIVE
+dotnet/announcements,dotnet,announcements,1369,52,359,Subscribe to this repo to be notified of Announcements and changes in .NET Core. ,Creative Commons Attribution 4.0 International,2022-06-29 17:39:04+00:00,2017-03-17T00:03:59Z,False,169,INACTIVE
+jimmysuncpt/Algorithms,jimmysuncpt,Algorithms,2189,645,8,"The codes and my solutions to exercises from the book ""Algorithms"" (4th edition) by Robert Sedgewick and Kevin Wayne.",,2022-06-29 16:47:39+00:00,2016-10-19T08:23:45Z,True,42344,INACTIVE
+Operational-Transformation/ot.js,Operational-Transformation,ot.js,2136,221,9,,MIT License,2022-06-29 16:29:59+00:00,2012-03-22T13:17:01Z,True,3232,INACTIVE
+woxingxiao/BubbleSeekBar,woxingxiao,BubbleSeekBar,3440,519,61,"A beautiful Android custom seekbar, which has a bubble view with progress appearing upon when seeking. 自定义SeekBar，进度变化更以可视化气泡样式呈现",,2022-06-29 13:11:46+00:00,2016-11-03T14:31:05Z,True,43994,INACTIVE
+glslify/glslify,glslify,glslify,2279,85,63,A node.js-style module system for GLSL! :sparkles:,Other,2022-06-29 02:02:58+00:00,2012-12-04T06:39:27Z,True,149,INACTIVE
+junosuarez/awesome-npx,junosuarez,awesome-npx,1308,53,20,🌟 packages and resources that work really well with https://github.com/zkat/npx 🕶,,2022-06-29 01:42:37+00:00,2017-06-27T17:41:51Z,True,31,INACTIVE
+google-research/parti,google-research,parti,1590,84,6,,Apache License 2.0,2022-06-28 23:02:25+00:00,2022-06-16T05:30:32Z,False,7768,INACTIVE
+cloneofsimo/minDiffusion,cloneofsimo,minDiffusion,1170,150,6,"Self-contained, minimalistic implementation of diffusion models with Pytorch.",,2022-06-28 18:33:35+00:00,2022-04-14T20:36:50Z,True,3680,INACTIVE
+sangyx/deep-finance,sangyx,deep-finance,1498,267,0,"Datasets, papers and books on AI & Finance.",MIT License,2022-06-28 16:18:59+00:00,2020-04-18T02:49:40Z,True,803,INACTIVE
+fighting41love/cocoNLP,fighting41love,cocoNLP,1130,255,25,A Chinese information extraction tool.,,2022-06-28 14:37:23+00:00,2018-11-16T06:09:09Z,True,933,INACTIVE
+bmizerany/pat,bmizerany,pat,1436,115,5,,MIT License,2022-06-28 12:19:41+00:00,2012-01-25T23:37:07Z,True,1005,INACTIVE
+fabacab/awesome-lockpicking,fabacab,awesome-lockpicking,1861,125,13,":unlock::sunglasses: A curated list of awesome guides, tools, and other resources related to the security and compromise of locks, safes, and keys.",Creative Commons Zero v1.0 Universal,2022-06-28 11:17:31+00:00,2017-06-18T20:01:00Z,False,58,INACTIVE
+udacity/frontend-nanodegree-resume,udacity,frontend-nanodegree-resume,1235,21333,5,This repository is used for one of the projects in Udacity's Front-End Web Developer Nanodegree program. Learn how to become a Front-End Developer today with line-by-line code reviewed projects and get a job with career services!,,2022-06-28 08:19:07+00:00,2014-09-23T10:08:07Z,True,67245,INACTIVE
+ndb796/Deep-Learning-Paper-Review-and-Practice,ndb796,Deep-Learning-Paper-Review-and-Practice,1156,334,10,꼼꼼한 딥러닝 논문 리뷰와 코드 실습,,2022-06-28 07:26:08+00:00,2020-09-02T02:07:21Z,True,57004,INACTIVE
+den4uk/andriller,den4uk,andriller,1556,253,11,"📱 Andriller - is software utility with a collection of forensic tools for smartphones. It performs read-only, forensically sound, non-destructive acquisition from Android devices.",MIT License,2022-06-27 22:00:44+00:00,2019-12-13T22:06:36Z,True,1379,INACTIVE
+mtuomi/SecondReality,mtuomi,SecondReality,1213,133,2,Source code and data of Second Reality by Future Crew in 1993,The Unlicense,2022-06-27 15:45:39+00:00,2013-08-01T15:56:54Z,True,7695,INACTIVE
+bobthecow/Ruler,bobthecow,Ruler,1073,140,10,A simple stateless production rules engine for modern PHP,MIT License,2022-06-27 14:53:05+00:00,2011-06-16T17:34:13Z,False,285,INACTIVE
+mcxiaoke/packer-ng-plugin,mcxiaoke,packer-ng-plugin,4803,856,21,下一代Android打包工具（对Gradle 7.x的支持，欢迎提PR）,Apache License 2.0,2022-06-27 13:21:58+00:00,2015-11-24T04:08:08Z,False,1458,INACTIVE
+udacity/cs344,udacity,cs344,1349,1146,12,Introduction to Parallel Programming class code,,2022-06-27 11:56:37+00:00,2013-02-05T01:31:43Z,False,68230,INACTIVE
+rasbt/python_reference,rasbt,python_reference,3887,939,8,"Useful functions, tutorials, and other Python-related things",,2022-06-27 11:54:42+00:00,2013-10-29T22:04:12Z,True,9211,INACTIVE
+jobbole/awesome-mysql-cn,jobbole,awesome-mysql-cn,2788,698,6,MySQL 资源大全中文版，分析工具、备份、性能测试、配置、部署、GUI 等,,2022-06-27 09:39:19+00:00,2015-11-03T11:18:35Z,True,14,INACTIVE
+curl/curl-up,curl,curl-up,44,24,0,All things related to the curl up conference series,MIT License,2022-12-31 23:59:10+00:00,2018-09-29T13:23:34Z,True,4,INACTIVE
+b-khan7276/Linux-Privilege-Escalation,b-khan7276,Linux-Privilege-Escalation,19,2,0,a script designed to help identify vulnerabilities and misconfigurations on a Linux system,,2022-12-31 23:48:42+00:00,2022-12-31T23:12:59Z,True,8,INACTIVE
+Bert0Neill/CleanArchitectureDemo,Bert0Neill,CleanArchitectureDemo,25,13,0,,,2022-12-31 23:46:46+00:00,2022-12-28T13:15:22Z,True,3569,INACTIVE
+kcaylor/pdf_summary,kcaylor,pdf_summary,10,2,0,Use openai to summarize research articles with python.,,2022-12-31 23:45:22+00:00,2022-12-31T23:23:02Z,True,607,INACTIVE
+yelsayd/youtube-pragma,yelsayd,youtube-pragma,29,4,0,,,2022-12-31 23:39:46+00:00,2021-09-30T05:59:00Z,True,36,INACTIVE
+TheDragonCode/laravel-ide-facades-helper,TheDragonCode,laravel-ide-facades-helper,13,2,0,"Laravel IDE Facade Helper, generates correct PHPDocs for your Facade classes, to improve auto-completion.",MIT License,2022-12-31 23:15:55+00:00,2020-07-07T16:22:54Z,False,137,INACTIVE
+TheDragonCode/laravel-app,TheDragonCode,laravel-app,28,11,0,,MIT License,2022-12-31 23:15:22+00:00,2019-09-12T14:57:52Z,False,120,INACTIVE
+TheDragonCode/api-response,TheDragonCode,api-response,37,0,2,Package for standardizing the responses from the API of your Symfony based applications.,MIT License,2022-12-31 23:13:45+00:00,2017-02-20T14:22:24Z,False,483,INACTIVE
+gtrxAC/gxarch,gtrxAC,gxarch,42,1,0,Simple fantasy computer architecture,MIT License,2022-12-31 23:12:32+00:00,2021-08-12T20:04:48Z,True,3894,INACTIVE
+iximeow/yaxpeax-eval,iximeow,yaxpeax-eval,12,1,0,batch eval tool for machine code. eval() but for asm.,,2022-12-31 23:07:43+00:00,2022-12-31T21:12:36Z,True,8,INACTIVE
+mark-caprio/SciDraw,mark-caprio,SciDraw,30,3,3,A system for preparing publication-quality scientific figures with Mathematica,GNU General Public License v3.0,2022-12-31 22:54:57+00:00,2018-08-23T23:42:39Z,True,987,INACTIVE
+mayur091193/q-google-map,mayur091193,q-google-map,29,3,9,q-google-map - Quasar app extension to integrate Google Maps https://q-google-map.netlify.app,MIT License,2022-12-31 22:48:23+00:00,2020-08-23T05:52:53Z,True,1239,INACTIVE
+lotfio/algeria-administrative-divisions,lotfio,algeria-administrative-divisions,10,4,1,"Algeria administrative divisions, wilaya, daira, baladiyah, states, counties and districts",MIT License,2022-12-31 22:40:34+00:00,2019-10-28T22:34:23Z,True,8664,INACTIVE
+antoncoding/opyn-monitor,antoncoding,opyn-monitor,46,11,11,Manage assets on Opyn V1 (Convexity).,MIT License,2022-12-31 22:24:03+00:00,2020-02-19T22:33:36Z,True,11284,INACTIVE
+typed-ember/ember-cli-typescript-blueprints,typed-ember,ember-cli-typescript-blueprints,10,14,32,TypeScript-aware blueprints for Ember CLI,MIT License,2022-12-31 22:22:13+00:00,2018-08-20T21:45:14Z,False,2695,INACTIVE
+ToNict/phalcon-sqlsrv,ToNict,phalcon-sqlsrv,16,19,4,Phalcon - MS SQL Server (PDO) Adapter,,2022-12-31 22:20:03+00:00,2015-10-29T07:16:59Z,True,10,INACTIVE
+arnon-weinberg/session,arnon-weinberg,session,15,1,1,GNOME session save and restore,,2022-12-31 22:09:47+00:00,2020-03-17T05:01:00Z,True,19,INACTIVE
+shridattdudhat/Raspberry-Pi-Compute-Module-4-Eagle-Footprint,shridattdudhat,Raspberry-Pi-Compute-Module-4-Eagle-Footprint,38,21,4,New Raspberry Pi Compute Module 4 Eagle Library and 3D Models,GNU General Public License v3.0,2022-12-31 22:03:37+00:00,2020-11-22T12:42:28Z,True,40,INACTIVE
+qubard/Script-Enforcer-Bypass,qubard,Script-Enforcer-Bypass,37,2,3,A Garry's Mod 13 (32/64 bit) SE bypass patch script,,2022-12-31 21:49:17+00:00,2019-12-17T08:09:49Z,True,3693,INACTIVE
+Raymonf/TricksterMap,Raymonf,TricksterMap,15,10,2,,Do What The F*ck You Want To Public License,2022-12-31 21:45:07+00:00,2018-05-10T00:45:59Z,True,1265,INACTIVE
+sr33j/kalshi-etf-playground,sr33j,kalshi-etf-playground,18,2,2,playground to test out your contract index ideas and execute other's published indexes,,2022-12-31 21:41:50+00:00,2022-12-27T04:12:38Z,True,73,INACTIVE
+Uvacoder/abc-collection-starter,Uvacoder,abc-collection-starter,17,5,5,,MIT License,2022-12-31 21:26:56+00:00,2022-10-16T03:53:09Z,True,5914,INACTIVE
+michaeldyrynda/carbon.vim,michaeldyrynda,carbon.vim,48,4,0,A Vim port of the IntelliJ Carbon theme,Apache License 2.0,2022-12-31 21:19:16+00:00,2022-02-22T22:11:07Z,True,11195,INACTIVE
+x42/harvid,x42,harvid,18,5,2,http ardour video daemon,GNU General Public License v2.0,2022-12-31 21:05:07+00:00,2013-01-30T23:24:27Z,False,193024,INACTIVE
+omar214/FIFA-X,omar214,FIFA-X,13,3,0,An online automated ticket reservation system for football matches in FIFA World Cup Qatar 2022,,2022-12-31 21:03:38+00:00,2022-12-31T18:24:15Z,True,9476,INACTIVE
+bjorkstromm/alpha-beta,bjorkstromm,alpha-beta,17,0,0,"A simple learning game, which uses Azure cognitive services, that I've made for my children",MIT License,2022-12-31 21:02:39+00:00,2018-10-08T18:49:33Z,True,329,INACTIVE
+claireaoi/hierarchical-rule-induction,claireaoi,hierarchical-rule-induction,14,2,2,Neuro-Symbolic Hierarchical Rule Induction ,Creative Commons Zero v1.0 Universal,2022-12-31 20:56:59+00:00,2022-06-15T07:15:58Z,True,1351,INACTIVE
+phryneas/format-with-prettier,phryneas,format-with-prettier,13,0,1,,,2022-12-31 20:53:34+00:00,2022-12-31T00:55:57Z,True,1033,INACTIVE
+kolebayev/valor-figma-plugin,kolebayev,valor-figma-plugin,11,2,9,Figma plugin for color pallette representation,,2022-12-31 20:48:24+00:00,2020-01-13T16:39:02Z,True,1022,INACTIVE
+komeilkma/LHC-monitoring-control-system,komeilkma,LHC-monitoring-control-system,18,0,0,System control software for the CERN project under development at ipm,,2022-12-31 20:48:09+00:00,2018-07-02T13:21:29Z,True,2582,INACTIVE
+xoac/endian_codec,xoac,endian_codec,12,2,4,Endianness trait with derive procedural macro. ,MIT License,2022-12-31 20:44:46+00:00,2020-01-20T23:53:47Z,True,57,INACTIVE
+framesurge/andromeda,framesurge,andromeda,10,0,0,A backend framework for building fast and flexible APIs rapidly.,MIT License,2022-12-31 20:31:11+00:00,2022-11-07T00:45:57Z,True,3,INACTIVE
+ashifolfi/Chisel,ashifolfi,Chisel,12,1,6,"A multiplatform, godot-based level editor for games","BSD 2-Clause ""Simplified"" License",2022-12-31 20:30:03+00:00,2022-07-19T18:04:54Z,True,4186,INACTIVE
+framesurge/jacaranda,framesurge,jacaranda,12,0,0,A typed and reactive Rust styling system for the web and beyond.,MIT License,2022-12-31 20:29:38+00:00,2022-12-19T00:59:51Z,True,2,INACTIVE
+pegasus-1998/horrible-game,pegasus-1998,horrible-game,12,0,0,躲避怪物追捕的小游戏,MIT License,2022-12-31 20:29:20+00:00,2022-10-25T14:33:27Z,True,5272,INACTIVE
+seanyx/RivWidthCloudPaper,seanyx,RivWidthCloudPaper,137,41,5,A Google Earth Engine based algorithm that extracts river centerlines and widths from satellite images,Other,2022-12-31 23:45:17+00:00,2019-05-06T15:01:04Z,True,272,INACTIVE
+duyduong/flutter_native_admob,duyduong,flutter_native_admob,62,80,60,Plugin to integrate native firebase admob to Flutter application,MIT License,2022-12-31 23:34:58+00:00,2018-11-26T22:49:49Z,True,209,INACTIVE
+jamesdruhan/vue-jd-table,jamesdruhan,vue-jd-table,74,14,7,An advanced and flexible Vue.js 2.x component for displaying data tables.,,2022-12-31 23:10:44+00:00,2019-03-01T19:05:27Z,True,1648,INACTIVE
+dut-iptv/dut-iptv.github.io,dut-iptv,dut-iptv.github.io,90,32,0,"Kodi repo with addons for CanalDigitaal IPTV, F1 TV, KPN/Telfort/XS4All iTV, NLZiet, Telenet, T-Mobile TV, Videoland and Ziggo Go",,2022-12-31 23:00:10+00:00,2020-06-13T18:31:20Z,False,10654,INACTIVE
+Toylerrr/ELEGOO_Neptune2_Cura,Toylerrr,ELEGOO_Neptune2_Cura,51,7,2,This is a Cura profile for the ELEGOO Neptune 2,,2022-12-31 22:48:22+00:00,2021-06-09T01:24:47Z,True,1155,INACTIVE
+dream2023/vue-ele-upload-image,dream2023,vue-ele-upload-image,70,31,21,基于 element-ui 的简单且强大的图片上传组件,,2022-12-31 22:42:43+00:00,2019-06-12T12:45:38Z,True,7113,INACTIVE
+omidnikrah/profile-activity-generator,omidnikrah,profile-activity-generator,110,37,5,Generate custom profile activity for your profile README,,2022-12-31 22:27:09+00:00,2020-07-14T22:23:16Z,True,31,INACTIVE
+kineticsocial/angularjs-datetime-picker,kineticsocial,angularjs-datetime-picker,64,77,48,AngularJS DateTime Picker Without JQuery and Bootstrap,MIT License,2022-12-31 22:26:57+00:00,2015-06-15T16:43:47Z,True,807,INACTIVE
+SystangoTechnologies/DjangoUnboxed,SystangoTechnologies,DjangoUnboxed,84,35,6,Production ready django based starter kit,MIT License,2022-12-31 21:55:13+00:00,2018-05-03T13:54:51Z,True,50,INACTIVE
+mcthulhu/jorkens,mcthulhu,jorkens,64,7,5,epub reader based on epub.js for foreign language learners,,2022-12-31 21:47:07+00:00,2020-06-07T22:17:12Z,True,6290,INACTIVE
+FlyingRoastDuck/MetaCam_DSCE,FlyingRoastDuck,MetaCam_DSCE,58,11,2,"Code for our CVPR 2021 paper ""MetaCam+DSCE""",,2022-12-31 20:35:36+00:00,2021-03-08T01:44:44Z,True,571,INACTIVE
+rolyatmax/tictactoe,rolyatmax,tictactoe,59,13,14,Tic Tac Toe Machine Learning,,2022-12-31 20:10:11+00:00,2014-04-13T17:51:24Z,True,2015,INACTIVE
+hashblock/solana-cli-program-template,hashblock,solana-cli-program-template,51,12,1,"A template with cookie cutter CLI, Program and Integration tests for Solana blockchain",,2022-12-31 20:03:31+00:00,2021-06-08T09:54:32Z,True,162,INACTIVE
+amcharts/amcharts3-react,amcharts,amcharts3-react,118,47,32,Official amCharts V3 React component,Apache License 2.0,2022-12-31 19:52:37+00:00,2016-08-09T19:45:53Z,True,217,INACTIVE
+unitycoder/UnityInvokeAI,unitycoder,UnityInvokeAI,103,9,2,simple Unity editor UI for calling InvokeAI (stable diffusion) web interface (locally),MIT License,2022-12-31 19:45:34+00:00,2022-11-04T15:36:13Z,True,36,INACTIVE
+ezesundayeze/forgotpassword,ezesundayeze,forgotpassword,85,53,0,A secure way to implement forgot password,,2022-12-31 19:17:24+00:00,2021-01-15T08:05:07Z,True,133,INACTIVE
+chopicalqui/TurboDataMiner,chopicalqui,TurboDataMiner,59,14,0,"The objective of this Burp Suite extension is the flexible and dynamic extraction, correlation, and structured presentation of information from the Burp Suite project as well as the flexible and dynamic on-the-fly modification of outgoing or incoming HTTP requests using Python scripts. Thus, Turbo Data Miner shall aid in gaining a better and faster understanding of the data collected by Burp Suite.",GNU General Public License v3.0,2022-12-31 19:13:17+00:00,2020-05-29T13:25:10Z,True,2588,INACTIVE
+steveruizok/polyclip-js,steveruizok,polyclip-js,61,1,0,A JavaScript implementation of the Greiner-Hormann clipping algorithm.,MIT License,2022-12-31 18:54:17+00:00,2022-12-31T16:41:04Z,True,186,INACTIVE
+dhruvik7/obsidian-daily-stats,dhruvik7,obsidian-daily-stats,111,20,26,Plugin to view your daily word count across all notes in your Obsidian.md vault.,,2022-12-31 18:51:19+00:00,2021-02-14T05:02:06Z,True,296,INACTIVE
+primus/ultron,primus,ultron,63,11,2,Ultron is high-intelligence robot. It gathers intel so it can start improving upon his rudimentary design.,MIT License,2022-12-31 18:47:34+00:00,2014-11-11T13:06:07Z,True,48,INACTIVE
+pcattori/hmr-from-scratch,pcattori,hmr-from-scratch,56,1,0,,MIT License,2022-12-31 18:02:07+00:00,2022-12-29T17:56:36Z,True,35,INACTIVE
+pelednoam/mmvt,pelednoam,mmvt,95,26,155,The Multi-Modality Visualization Tool (MMVT) is built for researchers who wish to have a better understanding of their neuroimaging anatomical and spatio-temporal data,,2022-12-31 18:00:26+00:00,2015-09-24T19:48:21Z,True,57,INACTIVE
+indieweb/blank-gh-site,indieweb,blank-gh-site,121,197,2,Setup a simple new indieweb site on a domain name in mere minutes with this project.,,2022-12-31 17:37:54+00:00,2016-01-24T17:53:15Z,True,15,INACTIVE
+godfat/rest-core,godfat,rest-core,57,12,6,Various rest-builder middleware for building REST clients.,Apache License 2.0,2022-12-31 17:31:11+00:00,2011-05-26T17:52:49Z,True,2517,INACTIVE
+exflickr/flamework,exflickr,flamework,125,30,2,Flickr-style PHP Framework,"BSD 2-Clause ""Simplified"" License",2022-12-31 17:15:05+00:00,2010-08-18T16:19:01Z,True,1131,INACTIVE
+anggrayudi/MaterialPreference,anggrayudi,MaterialPreference,117,18,0,⚙️ A library designed to replace default preferences on Android framework with something beauty.,Apache License 2.0,2022-12-31 17:04:04+00:00,2018-06-30T15:14:16Z,True,4182,INACTIVE
+bbepis/NStrip,bbepis,NStrip,74,10,2,".NET Assembly stripper, publicizer and general utility tool",MIT License,2022-12-31 16:52:08+00:00,2021-07-31T09:21:59Z,True,46,INACTIVE
+mestiez/ppg-snippets,mestiez,ppg-snippets,67,175,34,a number of useful code snippets that should help users write People Playground mods,,2022-12-31 16:39:55+00:00,2020-06-15T16:16:35Z,True,55,INACTIVE
+JohnHammond/pyminify,JohnHammond,pyminify,78,17,2,Compress a Python script to a command-line one-liner,,2022-12-31 16:24:08+00:00,2020-08-07T23:50:54Z,True,0,INACTIVE
+lovesh/bulletproofs-r1cs-gadgets,lovesh,bulletproofs-r1cs-gadgets,92,20,5,Arithmatic circuits convertible to R1CS based on Bulletproofs,Apache License 2.0,2022-12-31 16:20:15+00:00,2019-04-17T14:05:16Z,True,124,INACTIVE
+tom-2015/rpi-ws2812-server,tom-2015,rpi-ws2812-server,173,42,29,Raspberry Pi WS2812 (web) server tool,,2022-12-31 15:41:32+00:00,2015-02-11T16:34:19Z,True,7082,INACTIVE
+louk78/crypto_project,louk78,crypto_project,64,30,1,"AES, CMAC, SHA256, HMAC and RSA written in C.",MIT License,2022-12-31 15:39:58+00:00,2017-04-13T02:00:56Z,True,38,INACTIVE
+CubikNeRubik/angular-electron-typeorm-starter,CubikNeRubik,angular-electron-typeorm-starter,64,29,16,"This is a start kit for easy launch of Electron, Angular 8 + Material and TypeORM + SQLite.",MIT License,2022-12-31 15:38:02+00:00,2018-08-06T22:28:50Z,False,5724,INACTIVE
+lusaxweb/devAwesome,lusaxweb,devAwesome,52,24,13,🐣 Upload your own sites as portfolio or projects of your github,MIT License,2022-12-31 15:37:56+00:00,2018-08-05T19:47:17Z,True,3345,INACTIVE
+lmxdawn/him-vue,lmxdawn,him-vue,195,57,14,开源的H5即时聊天系统 spring-boot + netty + protobuf + vue ~,Other,2022-12-31 15:30:13+00:00,2019-01-04T02:46:30Z,True,4862,INACTIVE
+cmvnd/fonts,cmvnd,fonts,444,17,2,tiny bitmap fonts,GNU General Public License v3.0,2022-12-31 21:49:18+00:00,2013-05-07T01:00:07Z,True,11573,INACTIVE
+optix2000/totsugeki,optix2000,totsugeki,466,42,6,Guilty Gear Strive Proxy for faster loading screens.,"BSD 3-Clause ""New"" or ""Revised"" License",2022-12-31 18:30:38+00:00,2021-07-25T20:45:11Z,True,224,INACTIVE
+gncyyldz/Mini-E-Ticaret-API,gncyyldz,Mini-E-Ticaret-API,393,45,2,,,2022-12-31 16:35:19+00:00,2022-04-02T13:04:41Z,True,1893,INACTIVE
+inkyblackness/imgui-go,inkyblackness,imgui-go,815,103,0,"Go wrapper library for ""Dear ImGui"" (https://github.com/ocornut/imgui) ",Other,2022-12-31 12:23:04+00:00,2018-05-21T17:50:01Z,False,2358,INACTIVE
+bkamins/The-Julia-Express,bkamins,The-Julia-Express,276,39,0,A concise Julia language introductory manual for programmers.,MIT License,2022-12-31 12:13:58+00:00,2016-06-08T15:06:10Z,False,685,INACTIVE
+casperiv0/ghostybot,casperiv0,ghostybot,219,101,0,"🤖 A feature-rich Discord bot with +200 commands for Discord servers. Economy, util, fun, music, admin and more! Built with Next.js and Discord.js",Apache License 2.0,2022-12-31 12:08:16+00:00,2020-07-20T12:31:43Z,False,8201,INACTIVE
+whl1729/book,whl1729,book,284,127,1,backup some books,,2022-12-31 11:14:02+00:00,2018-05-18T17:07:36Z,True,4684057,INACTIVE
+SmallChi/JT1078,SmallChi,JT1078,231,149,1,JT1078协议、GB1078协议、道路运输车辆卫星定位系统-视频通讯协议,MIT License,2022-12-31 09:49:01+00:00,2019-07-01T12:44:23Z,True,91110,INACTIVE
+Meteor-Community-Packages/meteor-autocomplete,Meteor-Community-Packages,meteor-autocomplete,350,106,68,Client/server autocompletion designed for Meteor's collections and reactivity.,MIT License,2026-02-22 04:54:03+00:00,2013-09-20T05:59:32Z,True,230,INACTIVE
+SteamGridDB/steamgriddb-manager,SteamGridDB,steamgriddb-manager,410,55,93,Automatically find games from launchers on your system and import them into your Steam library with a click of a button.,MIT License,2022-12-31 07:47:59+00:00,2019-03-26T11:05:25Z,True,987,INACTIVE
+jaretburkett/electron-icon-maker,jaretburkett,electron-icon-maker,216,50,14,An icon generator to generate all the icon files needed for electron packaging,MIT License,2022-12-31 05:50:30+00:00,2017-03-17T18:21:05Z,True,148,INACTIVE
+AzureAD/azure-activedirectory-library-for-dotnet,AzureAD,azure-activedirectory-library-for-dotnet,356,211,0,ADAL authentication libraries for .net,MIT License,2022-12-31 05:47:02+00:00,2014-04-24T20:29:51Z,True,15909,INACTIVE
+nvimdev/zephyr-nvim,nvimdev,zephyr-nvim,375,54,3,A dark neovim colorscheme written in lua,MIT License,2022-12-31 04:37:49+00:00,2020-10-06T12:39:53Z,True,53,INACTIVE
+dn0m1n8tor/learn365,dn0m1n8tor,learn365,229,37,0,This repository is about @AnubhavSingh_'s 365 days of Learning Tweets collection.,,2022-12-31 03:42:58+00:00,2021-12-31T09:00:53Z,True,576,INACTIVE
+afollestad/assent,afollestad,assent,845,55,6,"🙏 Android Runtime Permissions made easy and compact, for Kotlin and AndroidX. With coroutines support!",Apache License 2.0,2022-12-31 02:47:21+00:00,2015-11-29T17:41:11Z,False,497,INACTIVE
+moyix/gpt-wpre,moyix,gpt-wpre,380,30,0,Whole-Program Reverse Engineering with GPT-3,MIT License,2022-12-31 02:26:20+00:00,2022-12-31T02:04:11Z,True,625,INACTIVE
+notedit/rtmp-to-webrtc,notedit,rtmp-to-webrtc,217,60,16,rtmp to  webrtc,,2022-12-31 01:59:45+00:00,2018-03-31T12:51:04Z,True,525,INACTIVE
+d2-projects/d2-admin-start-kit,d2-projects,d2-admin-start-kit,746,374,37,Start kit of D2Admin,MIT License,2022-12-31 00:08:48+00:00,2018-07-04T05:34:21Z,True,14033,INACTIVE
+SimbCo/httpster,SimbCo,httpster,339,37,6,Simple http server for quick loading of content,,2022-12-30 23:51:18+00:00,2012-04-20T22:42:05Z,True,2624,INACTIVE
+useragents/Discord-Token-Checker,useragents,Discord-Token-Checker,292,4,0,Loops through a list of Discord tokens in a file to check if they are valid/invalid,,2022-12-30 23:45:14+00:00,2022-04-28T20:13:19Z,True,10,INACTIVE
+useragents/Instagram-Username-Auto-Claimer,useragents,Instagram-Username-Auto-Claimer,333,38,9,Fast and multi-threaded script to automatically claim targeted username including 14 day bypass,,2022-12-30 23:44:57+00:00,2022-04-08T19:08:04Z,True,42,INACTIVE
+mattgodbolt/zindex,mattgodbolt,zindex,657,40,19,Create an index on a compressed text file,"BSD 2-Clause ""Simplified"" License",2022-12-30 23:34:59+00:00,2015-02-26T13:33:45Z,True,3527,INACTIVE
+MolochVentures/moloch,MolochVentures,moloch,676,267,36,👹 Moloch whose mind is pure machinery! Moloch whose blood is running money!,MIT License,2022-12-30 22:43:48+00:00,2018-07-27T17:29:49Z,True,2000,INACTIVE
+proji-rocks/proji,proji-rocks,proji,201,11,2,A powerful cross-platform project templating tool.,MIT License,2022-12-30 22:23:07+00:00,2019-07-09T01:09:37Z,False,29301,INACTIVE
+SimFeedback/SimFeedback-AC-Servo,SimFeedback,SimFeedback-AC-Servo,313,62,14,SimFeedback AC Servo Version - Virtual Racing Motion Simulator ,,2022-12-30 21:18:02+00:00,2018-07-08T22:06:18Z,True,57674,INACTIVE
+emerleite/node-gravatar,emerleite,node-gravatar,418,52,12,Node.JS library to generate gravatar URLs,,2022-12-30 20:51:52+00:00,2011-02-19T19:42:05Z,True,175,INACTIVE
+dan-divy/spruce,dan-divy,spruce,507,117,13,A social networking platform made using Node.js and MongoDB,MIT License,2022-12-30 20:44:41+00:00,2019-01-16T12:46:40Z,True,112144,INACTIVE
+webroo/dummy-json,webroo,dummy-json,376,61,11,Generates random dummy JSON data in Node.js,MIT License,2022-12-30 20:42:48+00:00,2013-06-13T15:42:53Z,False,183,INACTIVE
+IndigoUnited/node-promise-retry,IndigoUnited,node-promise-retry,318,26,11,"Retries a function that returns a promise, leveraging the power of the retry module.",MIT License,2022-12-30 20:36:01+00:00,2015-01-10T16:21:03Z,True,60,INACTIVE
+DataFire/DataFire,DataFire,DataFire,578,80,25,A framework for building integrations and APIs,MIT License,2022-12-30 20:25:04+00:00,2016-11-07T16:24:34Z,True,12514,INACTIVE
+mjkaufer/Messer,mjkaufer,Messer,454,62,30,:speech_balloon: Command-line messaging for Facebook Messenger,ISC License,2022-12-30 20:20:35+00:00,2015-06-30T18:22:55Z,True,984,INACTIVE
+NikolaiT/Crawling-Infrastructure,NikolaiT,Crawling-Infrastructure,439,35,26,"Distributed crawling infrastructure running on top of severless computation, cloud storage (such as S3) and sophisticated queues.",GNU Affero General Public License v3.0,2022-12-30 20:20:23+00:00,2020-05-09T12:47:00Z,True,17870,INACTIVE
+echamudi/opencv-wasm,echamudi,opencv-wasm,362,38,18,Precompiled OpenCV 4.3.0 to JavaScript + WebAssembly for node and deno. 🦕,"BSD 3-Clause ""New"" or ""Revised"" License",2022-12-30 20:17:54+00:00,2020-04-18T13:18:32Z,True,5842,INACTIVE
+bublejs/buble,bublejs,buble,872,63,86,,MIT License,2022-12-30 19:57:47+00:00,2017-09-23T17:13:51Z,True,1260,INACTIVE
+rafinskipg/git-changelog,rafinskipg,git-changelog,355,86,16,"Generates a git changelog, CLI or grunt plugin, inspired & based on Angular JS changelog generator",MIT License,2022-12-30 19:42:16+00:00,2013-11-15T13:50:13Z,True,702,INACTIVE
+jbyuki/instant.nvim,jbyuki,instant.nvim,1415,28,9,collaborative editing in Neovim using built-in capabilities,MIT License,2022-12-31 22:59:34+00:00,2020-09-03T05:41:48Z,True,712,INACTIVE
+tiagoad/suicide-linux,tiagoad,suicide-linux,1012,49,4,"@qntm's Suicide Linux, now available on Docker!",,2022-12-31 21:41:17+00:00,2017-07-04T16:03:10Z,True,539,INACTIVE
+nidem/kerberoast,nidem,kerberoast,1494,314,0,,Apache License 2.0,2022-12-31 17:17:28+00:00,2014-09-22T14:46:49Z,True,71,INACTIVE
+hilongjw/vue-zhihu-daily,hilongjw,vue-zhihu-daily,1273,268,13,zhihu daily spa with vue  线上演示在这里 ---->,,2022-12-31 15:36:04+00:00,2016-05-21T06:32:55Z,True,4187,INACTIVE
+roncoo/roncoo-pay,roncoo,roncoo-pay,4967,2582,31,龙果支付系统（roncoo-pay）是国内首款开源的互联网支付系统，拥有独立的账户体系、用户体系、支付接入体系、支付交易体系、对账清结算体系。目标是打造一款集成主流支付方式且轻量易用的支付收款系统，满足互联网业务系统打通支付通道实现支付收款和业务资金管理等功能。,Apache License 2.0,2022-12-31 13:23:01+00:00,2016-07-21T02:46:06Z,True,18383,INACTIVE
+piotrmurach/tty,piotrmurach,tty,2531,82,14,Toolkit for developing sleek command line apps.,MIT License,2022-12-31 11:46:26+00:00,2012-09-30T20:21:06Z,False,4756,INACTIVE
+evanw/webgl-water,evanw,webgl-water,1220,259,15,WebGL Water Demo,,2022-12-31 11:43:00+00:00,2015-03-08T18:14:21Z,True,252,INACTIVE
+lhunath/bash.academy,lhunath,bash.academy,1046,122,11,The http://bash.academy website,Creative Commons Attribution Share Alike 4.0 International,2022-12-31 11:17:58+00:00,2014-04-14T20:40:04Z,True,9334,INACTIVE
+gamelab/kiwi.js,gamelab,kiwi.js,1459,192,75,Kiwi.js is a blazingly fast mobile & desktop browser based HTML5 game framework. It uses CocoonJS for publishing to the AppStore.,MIT License,2022-12-31 07:47:52+00:00,2013-07-15T23:30:04Z,True,50005,INACTIVE
+nchudleigh/vimac,nchudleigh,vimac,3665,148,131,Productive macOS keyboard-driven navigation,GNU General Public License v3.0,2022-12-31 04:08:41+00:00,2019-09-05T14:27:51Z,True,10561,INACTIVE
+mishk0/slack-bot-api,mishk0,slack-bot-api,1345,171,75,:rocket: Simple way to control your Slack Bot,MIT License,2022-12-30 23:50:36+00:00,2015-05-30T13:41:55Z,True,246,INACTIVE
+laike9m/Cyberbrain,laike9m,Cyberbrain,2541,157,41,"Python debugging, redefined.",MIT License,2022-12-30 22:40:02+00:00,2020-03-23T00:59:43Z,False,1898,INACTIVE
+LingDong-/qiji-font,LingDong-,qiji-font,1597,84,30,齊伋體 - typeface from Ming Dynasty woodblock printed books,SIL Open Font License 1.1,2022-12-30 19:38:32+00:00,2020-01-28T15:19:38Z,True,34781,INACTIVE
+LeCoupa/vuedarkmode,LeCoupa,vuedarkmode,1086,71,8,👩‍🎨👨‍🎨 A minimalist dark design system for Vue.js. Based components designed for the insomniacs who enjoy dark interfaces as much as we do.,MIT License,2022-12-30 19:31:48+00:00,2018-09-23T21:35:51Z,True,4955,INACTIVE
+medialize/sass.js,medialize,sass.js,1192,135,31,Sass.js - API for emscripted libsass to run in the browser,MIT License,2022-12-30 18:54:22+00:00,2014-01-12T21:03:33Z,True,52916,INACTIVE
+lipp/login-with,lipp,login-with,2340,144,39,Stateless login-with microservice for OAuth,MIT License,2022-12-30 16:38:38+00:00,2017-01-05T08:07:21Z,True,786,INACTIVE
+openkraken/kraken,openkraken,kraken,4932,302,207,"A web standards-compliant, high-performance rendering engine based on Flutter.",Apache License 2.0,2022-12-30 15:02:55+00:00,2020-12-04T08:55:45Z,True,174583,INACTIVE
+Conchylicultor/DeepQA,Conchylicultor,DeepQA,2917,1160,93,"My tensorflow implementation of ""A neural conversational model"", a Deep learning based chatbot",Apache License 2.0,2022-12-30 14:42:37+00:00,2016-07-07T17:17:20Z,True,11833,INACTIVE
+algolia/react-instantsearch,algolia,react-instantsearch,1967,372,0,"⚡️ Lightning-fast search for React and React Native applications, by Algolia.",MIT License,2022-12-30 12:33:24+00:00,2017-04-04T11:45:29Z,False,139836,INACTIVE
+jiqizhixin/Artificial-Intelligence-Terminology-Database,jiqizhixin,Artificial-Intelligence-Terminology-Database,2017,341,15,A comprehensive mapping database of English to Chinese technical vocabulary in the artificial intelligence domain,Other,2022-12-30 08:36:01+00:00,2017-06-27T15:36:56Z,True,2341,INACTIVE
+chaplinjs/chaplin,chaplinjs,chaplin,2834,224,45,HTML5 application architecture using Backbone.js,Other,2022-12-30 06:52:38+00:00,2012-02-11T14:14:04Z,True,3609,INACTIVE
+Alpha-Yang/CS-BAOYAN-2022,Alpha-Yang,CS-BAOYAN-2022,1518,156,5,计算机保研交流群（QQ群号：605176069）,,2022-12-30 04:46:41+00:00,2021-10-16T01:09:11Z,True,111118,INACTIVE
+MrBlenny/react-flow-chart,MrBlenny,react-flow-chart,1551,305,99,"🌊 A flexible, stateless, declarative flow chart library for react.",MIT License,2022-12-30 02:01:09+00:00,2018-11-07T01:34:23Z,True,14619,INACTIVE
+schollz/find3,schollz,find3,4774,368,79,"High-precision indoor positioning framework, version 3.",MIT License,2022-12-30 00:57:30+00:00,2018-02-15T16:23:43Z,False,20689,INACTIVE
+lloyd/node-memwatch,lloyd,node-memwatch,2505,295,55,"A NodeJS library to keep an eye on your memory usage, and discover and isolate leaks.",,2022-12-29 17:24:55+00:00,2012-02-07T17:15:52Z,False,433,INACTIVE
+tomer8007/widevine-l3-decryptor,tomer8007,widevine-l3-decryptor,1227,293,5,A Chrome extension that demonstrates bypassing Widevine L3 DRM,MIT License,2022-12-29 12:33:18+00:00,2020-10-17T19:24:02Z,True,2041,INACTIVE
+eldraco/domain_analyzer,eldraco,domain_analyzer,1863,237,10,Analyze the security of any domain by finding all the information possible. Made in python.,,2022-12-29 10:57:33+00:00,2017-08-08T18:52:34Z,True,2461,INACTIVE
+masmu/pulseaudio-dlna,masmu,pulseaudio-dlna,1276,162,116,A lightweight streaming server which brings DLNA / UPNP and Chromecast support to PulseAudio and Linux,GNU General Public License v3.0,2022-12-29 09:01:53+00:00,2014-09-30T20:44:50Z,True,1769,INACTIVE
+kolorobot/spring-mvc-quickstart-archetype,kolorobot,spring-mvc-quickstart-archetype,1044,465,9,The project is a Maven archetype for Spring MVC web application.,,2022-12-29 07:41:46+00:00,2012-01-07T21:53:23Z,False,1178,INACTIVE
+DesignRevision/shards-ui,DesignRevision,shards-ui,1716,209,27,🎨Shards is a beautiful & modern Bootstrap 4 UI kit packed with extra templates and components.,MIT License,2022-12-29 04:44:21+00:00,2017-11-07T15:43:58Z,True,2671,INACTIVE
+WenmuZhou/DBNet.pytorch,WenmuZhou,DBNet.pytorch,1015,256,104,A pytorch re-implementation of Real-time Scene Text Detection with Differentiable Binarization,Apache License 2.0,2022-12-29 04:26:21+00:00,2019-11-29T03:38:37Z,True,1380,INACTIVE
+zouhir/lqip-loader,zouhir,lqip-loader,1207,43,8,Low Quality Image Placeholders (LQIP) for Webpack,,2022-12-29 03:51:42+00:00,2017-05-24T12:32:35Z,True,357,INACTIVE
+WebJournal/journaldev,WebJournal,journaldev,1329,1941,266,JournalDev Projects,MIT License,2022-12-29 01:06:53+00:00,2016-05-02T05:43:21Z,True,29597,INACTIVE
+timusus/Shuttle,timusus,Shuttle,2181,469,196,Shuttle Music Player,Other,2022-12-28 23:40:53+00:00,2017-02-21T11:06:23Z,True,9924,INACTIVE
+mr-kelly/KSFramework,mr-kelly,KSFramework,1817,394,7,"QQ Group：538722494，KSFramework = KEngine + SLua(or xLua) , Unity3D Framework/Toolsets focus on hot reload",Apache License 2.0,2022-12-28 18:41:33+00:00,2016-05-21T08:34:33Z,True,40709,INACTIVE
+snap-research/efficient-nn-tutorial,snap-research,efficient-nn-tutorial,12,0,0,Page for the CVPR 2023 Tutorial - Efficient Neural Networks: From Algorithm Design to Practical Mobile Deployments,,2023-06-30 23:59:49+00:00,2023-04-03T04:47:35Z,True,19867,INACTIVE
+VisualGameData/VIGAD,VisualGameData,VIGAD,10,0,18,A desktop application for continuous extraction of data from screen,MIT License,2023-06-30 23:55:48+00:00,2022-11-17T08:02:53Z,True,4152,INACTIVE
+fedeaar/aed3-practicas,fedeaar,aed3-practicas,17,3,0,,,2023-06-30 23:51:43+00:00,2023-03-28T13:53:43Z,True,469,INACTIVE
+K1DBO/slice-master-6000,K1DBO,slice-master-6000,34,21,12,Additional slice controls for your Flex 6000 series radio,,2023-06-30 23:49:49+00:00,2017-12-23T02:46:12Z,True,1972,INACTIVE
+Esri/crowdsource-polling,Esri,crowdsource-polling,20,13,13,Provides a means for citizens to provide feedback to their governments,Apache License 2.0,2023-06-30 23:41:12+00:00,2015-01-21T22:43:02Z,True,4583,INACTIVE
+hhj4ck/JailBreakEC6,hhj4ck,JailBreakEC6,17,4,0,,,2023-06-30 23:36:05+00:00,2023-01-17T12:05:19Z,True,15481,INACTIVE
+Esri/crowdsource-reporter,Esri,crowdsource-reporter,28,29,27,An ArcGIS Online group application template authored by organization and made available to constituents to report a problem or observation.,Apache License 2.0,2023-06-30 23:35:10+00:00,2014-10-01T21:21:29Z,True,8717,INACTIVE
+Esri/crowdsource-manager,Esri,crowdsource-manager,13,19,17,An ArcGIS Online group application template authored by organization and made available to operations staff to review incoming problems or observations; and assign problems or observations to appropriate staff.,Apache License 2.0,2023-06-30 23:33:26+00:00,2014-10-01T21:21:50Z,True,10780,INACTIVE
+MatinHosseinianFard/TesLang-compiler,MatinHosseinianFard,TesLang-compiler,10,0,0,Compiler Design course project,MIT License,2023-06-30 23:28:54+00:00,2023-03-27T08:48:00Z,False,812,INACTIVE
+b-dmitry1/SoftUSB,b-dmitry1,SoftUSB,14,3,1,Soft low-speed USB host for ARM,,2023-06-30 23:22:48+00:00,2022-03-10T14:26:16Z,True,47,INACTIVE
+mlebjerg/MemeMarketSignals,mlebjerg,MemeMarketSignals,10,3,5,,GNU Affero General Public License v3.0,2023-06-30 23:17:33+00:00,2022-04-20T12:34:19Z,True,29208,INACTIVE
+obito/gomouse,obito,gomouse,37,6,0,Library to generate human-like mouse mouvement.,,2023-06-30 23:16:45+00:00,2020-11-16T18:10:19Z,True,2,INACTIVE
+w4fz5uck5/LonelyALPC-BypassUAC,w4fz5uck5,LonelyALPC-BypassUAC,32,5,0,Lonely x64 binary to Bypass Win10 UAC utilizing ALPC method with [command line],,2023-06-30 23:03:24+00:00,2019-06-04T00:22:26Z,True,5412,INACTIVE
+vector5ai/vector5db,vector5ai,vector5db,12,2,0,Client-side vector database implementation in TypeScript,MIT License,2023-06-30 22:50:08+00:00,2023-04-30T20:32:36Z,True,95,INACTIVE
+Logophile/logophile,Logophile,logophile,11,2,5,A Book Reader that is build for humans,,2023-06-30 22:49:12+00:00,2016-02-10T20:22:32Z,True,73073,INACTIVE
+piotrmurach/strings-ansi,piotrmurach,strings-ansi,20,4,2,Handle ANSI escape codes in strings,MIT License,2023-06-30 22:49:07+00:00,2018-08-25T20:12:28Z,False,37,INACTIVE
+bahia0019/multisite-superlist,bahia0019,multisite-superlist,18,4,1,Replace the WordPress Multisite Sites List with a much better one,,2023-06-30 22:45:21+00:00,2020-04-27T22:42:00Z,True,8798,INACTIVE
+0xd34df00d/hsqoi,0xd34df00d,hsqoi,16,2,0,Haskell implementation of the QOI image format,"BSD 3-Clause ""New"" or ""Revised"" License",2023-06-30 22:25:50+00:00,2021-12-04T18:43:03Z,True,68,INACTIVE
+avik-das/build-your-own-raytracer-java,avik-das,build-your-own-raytracer-java,35,8,0,A Java implementation of the projects in https://avik-das.github.io/build-your-own-raytracer/,,2023-06-30 22:25:21+00:00,2017-09-03T21:24:17Z,True,368,INACTIVE
+BallisticLA/marla,BallisticLA,marla,15,3,1,Matlab Algorithms for Randomized Linear Algebra,,2023-06-30 22:21:40+00:00,2021-10-19T23:16:23Z,True,219,INACTIVE
+asweigart/automateboringstuff1stedition,asweigart,automateboringstuff1stedition,10,1,4,"This package installs the modules used in “Automate the Boring Stuff with Python”, 1st Edition.",,2023-06-30 22:20:19+00:00,2020-03-28T05:39:42Z,True,17,INACTIVE
+holmes-software/beammp-installer,holmes-software,beammp-installer,10,0,3,Unofficial BeamMP installer for Linux - solves black texture box issues,GNU General Public License v3.0,2023-06-30 22:20:18+00:00,2022-10-29T21:30:12Z,True,193,INACTIVE
+tdopierre/AttestationNumeriqueCOVID-19,tdopierre,AttestationNumeriqueCOVID-19,12,3,3,Générateur d'attestation numérique dérogatoire pour le confinement dû au Covid-19,,2023-06-30 22:20:16+00:00,2020-04-06T10:29:45Z,True,362,INACTIVE
+Koredotcom/KnowledgeGraphGenerator,Koredotcom,KnowledgeGraphGenerator,19,13,5,"Use Kore.ai's Knowledge Graph Generator to automatically extract terms from FAQs, define the hierarchy between these terms, and also associate the FAQs to the right terms.",,2023-06-30 22:20:04+00:00,2019-08-14T14:15:11Z,True,2267,INACTIVE
+qedsoftware/multipage-ocr,qedsoftware,multipage-ocr,19,11,1,(Python) Execute tesseract OCR on a multi-page PDF.,,2023-06-30 22:19:44+00:00,2013-03-10T07:37:18Z,True,12,INACTIVE
+peeesspee/BitsOJ,peeesspee,BitsOJ,16,4,1,Offline Judge for competitive programming contests.,MIT License,2023-06-30 22:19:30+00:00,2019-07-28T09:18:14Z,True,59429,INACTIVE
+Michael-Gibbons/OSB,Michael-Gibbons,OSB,19,2,18,An Opinionated Full Stack Shopify App Boiler,MIT License,2023-06-30 22:19:12+00:00,2022-07-04T10:18:09Z,False,2671,INACTIVE
+nikhilkumarsingh/PDF_AUDIO_READER,nikhilkumarsingh,PDF_AUDIO_READER,23,15,1,A simple and offline PDF audio reader,,2023-06-30 22:18:55+00:00,2017-10-10T03:08:54Z,True,59,INACTIVE
+atlanhq/airflow_blog,atlanhq,airflow_blog,23,10,4,Code that goes along with https://humansofdata.atlan.com/2018/06/apache-airflow-disease-outbreaks-india/,,2023-06-30 22:18:44+00:00,2018-06-18T10:32:39Z,True,10,INACTIVE
+nasser/Magic.Unity,nasser,Magic.Unity,16,3,1,Unity integration for the MAGIC compiler,,2023-06-30 22:14:25+00:00,2020-07-30T01:14:13Z,True,6849,INACTIVE
+gauthamp10/freedownloadmanager-linux-appimage,gauthamp10,freedownloadmanager-linux-appimage,13,2,1,FDM (freedownloadmanager) appimage recipe for linux distros.,MIT License,2023-06-30 22:12:18+00:00,2021-04-11T11:31:56Z,True,115,INACTIVE
+kekesh/CMSC131,kekesh,CMSC131,32,8,3,Course notes for CMSC 131: Object Oriented Programming I,,2023-06-30 22:05:50+00:00,2020-02-05T13:49:20Z,True,3612,INACTIVE
+jcs/twitframe,jcs,twitframe,14,6,5,Website data for twitframe.com,,2023-06-30 22:05:43+00:00,2019-01-18T15:30:11Z,False,45,INACTIVE
+chrislee35/snort-rule,chrislee35,snort-rule,13,5,1,parses and generates Snort rules similar to PERL's Snort::Rule,MIT License,2023-06-30 22:00:52+00:00,2011-03-11T23:36:41Z,True,45,INACTIVE
+WebDesignMastery/Flivan_01-07-23,WebDesignMastery,Flivan_01-07-23,13,11,0,Boost your website's performance with our complete tutorial on creating stunning flight booking landing pages using HTML and CSS.,,2023-06-30 21:58:32+00:00,2023-06-30T21:58:06Z,True,1320,INACTIVE
+N-CPUninter/Exemplo_analise_de_requisitos,N-CPUninter,Exemplo_analise_de_requisitos,61,21,0,Repositório com exemplo de criação diagramas e código com base em requisitos de sistema,GNU General Public License v3.0,2023-06-30 23:47:02+00:00,2023-06-30T21:32:16Z,True,820,INACTIVE
+ampas/aces-vwg-gamut-mapping-2020,ampas,aces-vwg-gamut-mapping-2020,59,14,1,ACES - Virtual Working Group - Gamut Mapping - 2020,Other,2023-06-30 23:35:35+00:00,2020-05-25T10:34:47Z,True,133860,INACTIVE
+CN-Belief/MIUI-,CN-Belief,MIUI-,159,26,5,因看到雪军用免费工具圈钱而突发奇想做的MIUI优化小程序,,2023-06-30 23:34:18+00:00,2023-01-04T01:19:13Z,True,36,INACTIVE
+ustunb/risk-slim,ustunb,risk-slim,143,35,8,simple customizable risk scores in python,"BSD 3-Clause ""New"" or ""Revised"" License",2023-06-30 23:29:58+00:00,2017-02-20T04:19:12Z,True,15627,INACTIVE
+maxlandon/wiregost,maxlandon,wiregost,60,15,0,Golang Implant & Post-Exploitation Framework,,2023-06-30 23:10:15+00:00,2019-12-11T20:21:14Z,True,69397,INACTIVE
+AssemblyAI-Community/python-speech-recognition-course,AssemblyAI-Community,python-speech-recognition-course,155,96,4,Python Speech Recognition Course,,2023-06-30 23:01:38+00:00,2022-05-18T21:12:38Z,True,3808,INACTIVE
+cvxgrp/cvxpower,cvxgrp,cvxpower,52,22,3,Power Network Optimization and Simulation.,Apache License 2.0,2023-06-30 22:53:14+00:00,2017-03-05T20:57:30Z,True,27037,INACTIVE
+altjx/ipwn,altjx,ipwn,153,22,3,,MIT License,2023-06-30 22:20:08+00:00,2013-06-22T00:33:41Z,True,256,INACTIVE
+asweigart/automateboringstuff,asweigart,automateboringstuff,54,17,4,"This package installs the modules used in ""Automate the Boring Stuff with Python"", 2nd Edition.",,2023-06-30 22:19:56+00:00,2020-03-26T21:08:57Z,True,1340,INACTIVE
+twitter/dict_minimize,twitter,dict_minimize,79,19,5,Access scipy optimizers from your favorite deep learning framework.,Apache License 2.0,2023-06-30 22:19:47+00:00,2020-08-04T03:35:37Z,True,71,INACTIVE
+sudonitin/Audio-book-generator,sudonitin,Audio-book-generator,73,13,2,Convert your ebooks to audiobooks. 📖->🎧,,2023-06-30 22:19:46+00:00,2018-09-09T15:39:16Z,True,4157,INACTIVE
+balevinstein/Probes,balevinstein,Probes,58,11,2,,MIT License,2023-06-30 22:18:58+00:00,2023-06-30T22:05:22Z,True,278,INACTIVE
+DocMarty84/koozic,DocMarty84,koozic,92,12,15,Self-hosted media streaming server,Other,2023-06-30 22:18:47+00:00,2016-09-03T13:21:07Z,True,98078,INACTIVE
+project-callisto/callisto-core,project-callisto,callisto-core,138,56,106,"Report intake, escrow, matching and secure delivery code for Callisto, an online reporting system for sexual assault.",GNU Affero General Public License v3.0,2023-06-30 22:18:41+00:00,2016-05-18T20:11:13Z,True,5008,INACTIVE
+willianjusten/my-trips,willianjusten,my-trips,54,20,0,,,2023-06-30 22:16:51+00:00,2021-02-28T21:46:05Z,True,961,INACTIVE
+nikaro/devc,nikaro,devc,51,4,0,cli tool to manage your devcontainers,GNU General Public License v3.0,2023-06-30 22:09:09+00:00,2020-02-26T10:03:48Z,False,4493,INACTIVE
+hadig/Focus-for-Youtube,hadig,Focus-for-Youtube,109,5,2,Safari Extension / Filter List to remove Distractions on YouTube ,GNU General Public License v3.0,2023-06-30 21:34:43+00:00,2019-04-28T01:15:30Z,False,2311,INACTIVE
+josh18/TinyMCE-FontAwesome-Plugin,josh18,TinyMCE-FontAwesome-Plugin,81,38,6,A plugin that lets you insert FontAwesome icons via TinyMCE,MIT License,2023-06-30 21:18:22+00:00,2014-02-28T03:13:09Z,True,334,INACTIVE
+johnelse/ocaml-irc-client,johnelse,ocaml-irc-client,52,15,8,OCaml IRC client library,MIT License,2023-06-30 21:18:20+00:00,2013-03-30T10:12:59Z,True,341,INACTIVE
+CrypticButter/ButteryTaskbar,CrypticButter,ButteryTaskbar,180,14,0,Hides the taskbar completely when the Start Menu is not open.,MIT License,2023-06-30 21:15:33+00:00,2018-10-20T11:06:11Z,True,670,INACTIVE
+lehrblogger/where-do-you-go,lehrblogger,where-do-you-go,112,10,0,Visualize your Foursquare check-ins as a heat map and share the places you go!,MIT License,2023-06-30 20:43:19+00:00,2010-01-03T09:47:17Z,False,3529,INACTIVE
+danielpatrickhug/GitModel,danielpatrickhug,GitModel,62,5,11,Codebase  topic modeling using GNNs(Node aggregation and clustering),Apache License 2.0,2023-06-30 20:31:42+00:00,2023-03-09T03:18:02Z,False,2682,INACTIVE
+esin/intheshell,esin,intheshell,155,10,2,Some Go and Linux magic 👻,,2023-06-30 20:22:00+00:00,2017-04-27T09:14:00Z,True,18,INACTIVE
+EpicKiwi/unreal-engine-editor-icons,EpicKiwi,unreal-engine-editor-icons,111,5,0,List of icons available in Unreal Engine Editor Slate Style,,2023-06-30 20:18:24+00:00,2020-04-22T08:01:04Z,True,3877,INACTIVE
+alexa-samples/skill-sample-nodejs-petmatch,alexa-samples,skill-sample-nodejs-petmatch,99,92,1,This Alexa Skill Kit sample shows how to build a skill using Dialog Management and Entity Resolution.,Other,2023-06-30 20:00:26+00:00,2017-11-22T21:57:40Z,False,268,INACTIVE
+blueapron/kafka-connect-protobuf-converter,blueapron,kafka-connect-protobuf-converter,94,53,18,Protobuf converter plugin for Kafka Connect,Other,2023-06-30 19:56:52+00:00,2018-01-03T16:14:27Z,False,145,INACTIVE
+williballenthin/python-evt,williballenthin,python-evt,52,14,2,Pure Python parser for classic Windows Event Log files (.evt),Apache License 2.0,2023-06-30 19:55:20+00:00,2015-01-24T16:07:47Z,True,24,INACTIVE
+grigory51/shbr-devops,grigory51,shbr-devops,79,44,0,Примеры из лекции про DevOps в ШБР,,2023-06-30 19:33:00+00:00,2021-07-14T17:07:29Z,False,3921,INACTIVE
+Canop/whalespotter,Canop,whalespotter,59,12,2,Find those big fat files and folders,MIT License,2023-06-30 19:31:32+00:00,2019-07-31T15:53:22Z,True,124,INACTIVE
+appvoid/vosper,appvoid,vosper,119,20,0,Real-Time Whisper Voice Recognition with vosk model feedback.,MIT License,2023-06-30 19:28:46+00:00,2022-11-15T17:41:49Z,True,59157,INACTIVE
+Hrishikesh332/Motivation.AI,Hrishikesh332,Motivation.AI,77,1,0,"Motivation.AI is your personal guide to success! Based on the vision of Dr. APJ Abdul Kalam, our AI-powered chatbot provides personalized motivation, practical advice, and inspirational stories to help achieve goals 💫",,2023-06-30 19:24:03+00:00,2023-03-03T05:39:50Z,False,59,INACTIVE
+jiggy-ai/hnsqlite,jiggy-ai,hnsqlite,158,6,12,hnsqlite integrates hnswlib and sqlite for simple text embedding search,Apache License 2.0,2023-06-30 19:20:17+00:00,2023-03-20T17:09:08Z,True,140,INACTIVE
+zenhack/tempest,zenhack,tempest,93,9,8,,Apache License 2.0,2023-06-30 19:16:46+00:00,2023-01-06T19:54:19Z,True,4665,INACTIVE
+cmontalvo251/MATLAB,cmontalvo251,MATLAB,55,36,0,This is my public repo of all my MATLAB Screen cast codes and other random codes written in MATLAB,,2023-06-30 19:11:04+00:00,2019-12-19T18:01:14Z,True,36519,INACTIVE
+emberjs/ember-mocha,emberjs,ember-mocha,130,62,49,Mocha helpers for testing Ember.js applications,Apache License 2.0,2023-06-30 18:48:51+00:00,2014-09-20T04:50:35Z,True,2244,INACTIVE
+hhvm/hack-codegen,hhvm,hack-codegen,346,93,7,Library to programatically generate Hack code and write it to signed files,MIT License,2023-06-30 23:11:16+00:00,2015-08-06T23:22:29Z,False,2096,INACTIVE
+xriley/pillar-theme,xriley,pillar-theme,232,202,4,Pillar - Bootstrap 5 Resume/CV Theme for Developers,,2023-06-30 23:05:20+00:00,2018-07-23T13:50:17Z,True,15458,INACTIVE
+hellerbarde/stapler,hellerbarde,stapler,295,55,38,A small utility making use of the pypdf library to provide a (somewhat) lighter alternative to pdftk ,Other,2023-06-30 22:22:32+00:00,2009-07-23T16:59:36Z,True,149,INACTIVE
+fboes/fritzbox-blacklist,fboes,fritzbox-blacklist,226,32,7,A list of domains to be blocked in my Fritz!Box,MIT License,2023-06-30 22:10:19+00:00,2015-07-02T12:16:16Z,True,24,INACTIVE
+bubble2k16/emus3ds,bubble2k16,emus3ds,267,40,33,Emulators for 3DS,,2023-06-30 21:59:09+00:00,2017-03-23T14:05:11Z,True,42455,INACTIVE
+firebase/quickstart-java,firebase,quickstart-java,239,147,10,Quickstart samples for Firebase Java Admin SDK,Apache License 2.0,2023-06-30 21:48:24+00:00,2016-04-26T17:15:07Z,True,335,INACTIVE
+sabber-slt/telegram-chatgpt-bot,sabber-slt,telegram-chatgpt-bot,212,34,2,NodeJS-based bot for ChatGPT that runs on Telegram now features advanced capabilities such as voice chat and image generation.,,2023-06-30 21:48:14+00:00,2023-04-26T08:43:46Z,True,17490,INACTIVE
+StanislavPetrovV/Minecraft,StanislavPetrovV,Minecraft,343,87,8,Voxel Engine (like Minecraft) in Python and OpenGL ,MIT License,2023-06-30 20:04:08+00:00,2023-06-25T21:30:43Z,True,707,INACTIVE
+stevejenkins/unifi-linux-utils,stevejenkins,unifi-linux-utils,719,119,24,Helpful Linux / Unix scripts for admins of Ubiquiti (UBNT) UniFi wireless products,MIT License,2023-06-30 19:26:43+00:00,2016-11-27T06:15:01Z,True,73,INACTIVE
+abacaj/mpt-30B-inference,abacaj,mpt-30B-inference,575,90,6,Run inference on MPT-30B using CPU,MIT License,2023-06-30 19:18:55+00:00,2023-06-26T05:30:01Z,True,4120,INACTIVE
+Blatzar/Redited,Blatzar,Redited,221,3,12,Edited Reddit to remove ads,,2023-06-30 19:13:59+00:00,2022-06-02T13:15:11Z,True,27,INACTIVE
+michiganrobotics/rob101,michiganrobotics,rob101,725,122,1,Pilot course for Robotics 101: Computational Linear Algebra,GNU General Public License v3.0,2023-06-30 18:56:03+00:00,2020-12-17T15:54:21Z,True,551867,INACTIVE
+princeton-vl/CoqGym,princeton-vl,CoqGym,416,52,1,A Learning Environment for Theorem Proving with the Coq proof assistant,GNU Lesser General Public License v2.1,2023-06-30 18:46:04+00:00,2019-05-24T22:31:20Z,True,33566,INACTIVE
+grpc-swagger/grpc-swagger,grpc-swagger,grpc-swagger,442,59,14,Debugging gRPC application with swagger-ui.,MIT License,2023-06-30 18:45:57+00:00,2018-12-30T06:14:45Z,True,1729,INACTIVE
+pmndrs/use-asset,pmndrs,use-asset,410,12,3,📦  A promise caching strategy for React Suspense,,2023-06-30 18:17:32+00:00,2020-09-17T17:59:47Z,True,360,INACTIVE
+TheBinitGhimire/Web-Shells,TheBinitGhimire,Web-Shells,348,150,1,Some of the best web shells that you might need!,MIT License,2023-06-30 17:55:02+00:00,2018-06-22T05:46:05Z,False,2299,INACTIVE
+raspofabs/dodbooksourcecode,raspofabs,dodbooksourcecode,491,19,2,Source code to the data-oriented design book,MIT License,2023-06-30 17:35:31+00:00,2018-08-11T14:39:54Z,True,38,INACTIVE
+tchaguitos/bolsonaro-replace,tchaguitos,bolsonaro-replace,252,9,0,"Extensão do Chrome que substitui ""Bolsonaro"" e ""Bolsomito"" por apelidos carinhosos da internet",,2023-06-30 17:11:45+00:00,2019-01-26T11:53:29Z,True,730,INACTIVE
+DanBigioi/DiffusionVideoEditing,DanBigioi,DiffusionVideoEditing,229,14,5,"Official project repo for paper ""Speech Driven Video Editing via an Audio-Conditioned Diffusion Model"" ",MIT License,2023-06-30 16:28:39+00:00,2023-01-11T10:02:44Z,True,143877,INACTIVE
+csr632/awesome-learning-resources,csr632,awesome-learning-resources,423,67,1,收集最优质的学习资料。专治“学习资料不足恐惧症”。,,2023-06-30 16:24:01+00:00,2018-06-10T06:21:08Z,True,106,INACTIVE
+Entanglion/entanglion,Entanglion,entanglion,475,48,3,The world's first open source quantum computing board game,Other,2023-06-30 16:22:40+00:00,2018-01-03T19:31:32Z,True,37333,INACTIVE
+ChadFulton/tsa-notebooks,ChadFulton,tsa-notebooks,297,177,22,Jupyter notebooks on time series econometrics topics.,,2023-06-30 16:11:45+00:00,2017-01-28T13:55:21Z,True,8053,INACTIVE
+moq/labs,moq,labs,697,74,12,The most popular and friendly mocking framework for .NET,MIT License,2023-06-30 14:47:26+00:00,2017-02-28T15:48:46Z,False,2233,INACTIVE
+OpenBMB/BMList,OpenBMB,BMList,345,14,1,A List of Big Models,Apache License 2.0,2023-06-30 14:34:50+00:00,2022-07-07T02:54:25Z,True,45466,INACTIVE
+mutecomm/go-sqlcipher,mutecomm,go-sqlcipher,202,71,10,Self-contained Go sqlite3 driver with an AES-256 encrypted sqlite3 database,Other,2023-06-30 14:21:28+00:00,2015-04-28T23:49:23Z,False,6106,INACTIVE
+ottypes/json1,ottypes,json1,331,28,14,This is an operational transform type replacement for ottypes/json0,,2023-06-30 13:53:41+00:00,2015-05-24T08:12:28Z,True,607,INACTIVE
+kgoettler/ursamajor-rEFInd,kgoettler,ursamajor-rEFInd,287,20,6,Ursa Major theme for rEFInd Bootloader,GNU General Public License v3.0,2023-06-30 13:24:44+00:00,2019-07-23T01:48:06Z,True,324,INACTIVE
+chanzuckerberg/sorbet-rails,chanzuckerberg,sorbet-rails,631,83,52,A set of tools to make the Sorbet typechecker work with Ruby on Rails seamlessly.,MIT License,2023-06-30 13:22:46+00:00,2019-04-18T21:24:37Z,False,2888,INACTIVE
+velzie/bookmarkfs,velzie,bookmarkfs,346,12,2,Exploit chrome's profile sync for free cloud storage,MIT License,2023-06-30 13:19:40+00:00,2022-09-18T04:04:27Z,True,1070,INACTIVE
+MindorksOpenSource/Dagger-Hilt-Tutorial,MindorksOpenSource,Dagger-Hilt-Tutorial,489,82,5,An example project to demonstrate how to use the Dagger-Hilt in Android.,,2023-06-30 13:05:28+00:00,2020-06-14T18:23:17Z,True,184,INACTIVE
+reasoning-machines/pal,reasoning-machines,pal,519,66,7,PaL: Program-Aided Language Models (ICML 2023),Apache License 2.0,2023-06-30 12:57:39+00:00,2022-11-18T14:48:18Z,True,2256,INACTIVE
+gaganode/gaga_android,gaganode,gaga_android,300,38,32,gaga_android,,2023-06-30 12:52:58+00:00,2022-12-09T05:40:39Z,True,63936,INACTIVE
+gaganode/gaga_android_sdk,gaganode,gaga_android_sdk,504,79,14,gaga_android_sdk,,2023-06-30 12:50:14+00:00,2022-12-09T05:40:23Z,True,1536,INACTIVE
+Araxeus/PNG-Upscale,Araxeus,PNG-Upscale,231,25,22,AI Super - Resolution,MIT License,2023-06-30 12:17:55+00:00,2021-02-17T16:08:34Z,False,162485,INACTIVE
+sacmehta/ESPNet,sacmehta,ESPNet,543,113,9,ESPNet: Efficient Spatial Pyramid of Dilated Convolutions for Semantic Segmentation,MIT License,2023-06-30 08:57:36+00:00,2018-02-18T00:09:29Z,True,32664,INACTIVE
+mengjian-github/copilot-analysis,mengjian-github,copilot-analysis,2212,253,7,"本文详细分析了 Github Copilot 这个基于机器学习的代码自动补全工具的实现原理。作者通过逆向工程的方式,深入探索了 Copilot 的核心逻辑,包括代码提示的入口、获取提示的核心方法、以及相关的缓存策略、实验特性等。",,2023-06-30 22:42:40+00:00,2023-06-04T18:56:08Z,True,4504,INACTIVE
+anaclumos/bing-chat-for-all-browsers,anaclumos,bing-chat-for-all-browsers,1438,103,1,Enable Bing ChatGPT on Chrome and Firefox,MIT License,2023-06-30 18:18:10+00:00,2023-02-11T02:02:56Z,False,1827,INACTIVE
+harleyQu1nn/AggressorScripts,harleyQu1nn,AggressorScripts,1528,306,3,Collection of Aggressor scripts for Cobalt Strike 3.0+ pulled from multiple sources,,2023-06-30 15:26:52+00:00,2017-04-21T12:14:35Z,True,194,INACTIVE
+gdquest-demos/godot-3-demos,gdquest-demos,godot-3-demos,1942,965,9,"Dozens of free and open source demos for the Godot game engine, version 3. Head to the link below for newer demos for Godot 4+",MIT License,2023-06-30 13:34:56+00:00,2017-05-23T16:12:01Z,False,8377,INACTIVE
+sumimakito/Awesome-qr.js,sumimakito,Awesome-qr.js,1702,246,55,An awesome QR code generator written in JavaScript.,Apache License 2.0,2023-06-30 12:29:32+00:00,2017-04-27T14:11:34Z,True,16793,INACTIVE
+tongcheng-security-team/NextScan,tongcheng-security-team,NextScan,1166,107,21,飞刃是一套完整的企业级黑盒漏洞扫描系统，集成漏洞扫描、漏洞管理、扫描资产、爬虫等服务。 拥有强大的漏洞检测引擎和丰富的插件库，覆盖多种漏洞类型和应用程序框架。,,2023-06-30 12:26:13+00:00,2023-03-17T05:47:33Z,False,598,INACTIVE
+foniod/redbpf,foniod,redbpf,1723,138,63,Rust library for building and running BPF/eBPF modules,Apache License 2.0,2023-06-30 10:23:27+00:00,2018-09-24T15:58:55Z,False,1129,INACTIVE
+MatsuriDayo/Matsuri,MatsuriDayo,Matsuri,2514,239,49,Matsuri (茉莉) / V2Ray / universal proxy toolchain for Android / Fork of SagerNet,Other,2023-06-30 09:15:30+00:00,2021-11-30T09:08:56Z,True,2564,INACTIVE
+PMSI-AlignAlytics/dimple,PMSI-AlignAlytics,dimple,2719,544,145,An object-oriented API for business analytics,Other,2023-06-30 08:46:19+00:00,2013-05-21T11:00:16Z,True,11924,INACTIVE
+shiyanhui/libcsp,shiyanhui,libcsp,1348,73,6,A concurrency C library 10x faster than Golang.,MIT License,2023-06-30 08:22:48+00:00,2020-04-06T19:51:44Z,True,104,INACTIVE
+RuedigerMoeller/fast-serialization,RuedigerMoeller,fast-serialization,1596,237,126,FST: fast java serialization drop in-replacement ,Apache License 2.0,2023-06-30 08:15:18+00:00,2013-12-05T20:36:00Z,True,5364,INACTIVE
+LeeJunHyun/Image_Segmentation,LeeJunHyun,Image_Segmentation,3096,629,5,"Pytorch implementation of U-Net, R2U-Net, Attention U-Net, and Attention R2U-Net.",,2023-06-30 05:20:58+00:00,2018-06-18T08:27:27Z,True,265,INACTIVE
+cdglabs/apparatus,cdglabs,apparatus,1051,61,40,A hybrid graphics editor and programming environment for creating interactive diagrams.,MIT License,2023-06-30 02:44:35+00:00,2015-09-21T23:59:41Z,True,15074,INACTIVE
+sinwindie/OSINT,sinwindie,OSINT,3492,463,8,Collections of tools and methods created to aid in OSINT collection,,2023-06-30 01:31:01+00:00,2019-06-15T22:38:53Z,True,12227,INACTIVE
+acantril/aws-sa-associate-saac02,acantril,aws-sa-associate-saac02,1403,931,12,Course Files for AWS Certified Solutions Architect Certification Course (SAAC02) - Adrian Cantrill,MIT License,2023-06-29 19:09:54+00:00,2020-02-13T21:53:47Z,True,135419,INACTIVE
+imran-parray/Mind-Maps,imran-parray,Mind-Maps,2651,554,1,Mind-Maps of Several Things,,2023-06-29 16:43:43+00:00,2020-08-20T13:09:13Z,True,31541,INACTIVE
+sxyu/svox2,sxyu,svox2,2886,356,84,Plenoxels: Radiance Fields without Neural Networks,"BSD 2-Clause ""Simplified"" License",2023-06-29 15:58:37+00:00,2021-10-10T20:34:14Z,True,7648,INACTIVE
+everythingishacked/Semaphore,everythingishacked,Semaphore,1939,27,3,A full-body keyboard using gestures to type through computer vision,GNU General Public License v3.0,2023-06-29 15:56:29+00:00,2023-03-27T02:27:09Z,True,6395,INACTIVE
+joshfarrant/shortcuts-js,joshfarrant,shortcuts-js,1758,110,58,A JavaScript iOS 12 Shortcuts creator,GNU General Public License v3.0,2023-06-29 15:36:41+00:00,2018-11-05T14:43:55Z,True,8228,INACTIVE
+google/exposure-notifications-server,google,exposure-notifications-server,2580,315,0,Exposure Notification Reference Server | Covid-19 Exposure Notifications,Apache License 2.0,2023-06-29 15:31:55+00:00,2020-04-29T23:03:36Z,False,10884,INACTIVE
+bumptech/stud,bumptech,stud,1422,195,62,The Scalable TLS Unwrapping Daemon,Other,2023-06-29 13:15:47+00:00,2011-06-10T17:48:30Z,True,746,INACTIVE
+runsidekick/sidekick,runsidekick,sidekick,1608,67,5,Sidekick is no longer in service,GNU Affero General Public License v3.0,2023-06-29 12:18:38+00:00,2022-08-22T13:46:15Z,True,527,INACTIVE
+mukulhase/WebWhatsapp-Wrapper,mukulhase,WebWhatsapp-Wrapper,2079,795,581,An API for sending and receiving messages over web.whatsapp [Working as of 18th May 2018],MIT License,2023-06-29 11:55:27+00:00,2016-05-06T13:17:41Z,True,1570,INACTIVE
+danielsaidi/Sheeeeeeeeet,danielsaidi,Sheeeeeeeeet,1757,114,2,"Sheeeeeeeeet is a Swift library for creating menus, custom action sheets, context menus etc.",MIT License,2023-06-29 08:26:45+00:00,2017-11-18T10:08:03Z,True,16941,INACTIVE
+yoksel/common-words,yoksel,common-words,3186,1263,1,"🧐 Слова, часто используемые в CSS-классах",,2023-06-29 07:34:06+00:00,2016-05-31T15:50:56Z,True,63,INACTIVE
+Dor1s/libfuzzer-workshop,Dor1s,libfuzzer-workshop,1298,293,3,"Repository for materials of ""Modern fuzzing of C/C++ Projects"" workshop.",Apache License 2.0,2023-06-29 06:18:14+00:00,2016-11-05T16:40:40Z,True,146976,INACTIVE
+sting8k/BurpSuite_403Bypasser,sting8k,BurpSuite_403Bypasser,1682,209,8,Burpsuite Extension to bypass 403 restricted directory,,2023-06-29 06:13:03+00:00,2020-11-12T12:49:12Z,True,117,INACTIVE
+rmlzy/my-ebook,rmlzy,my-ebook,1720,655,0,"我收集的电子书, 主要是软件开发方向",MIT License,2023-06-29 06:12:10+00:00,2020-08-12T02:35:46Z,True,1846957,INACTIVE
+penk/penkesu,penk,penkesu,2120,83,11,Penkesu Computer - A Homebrew Retro-style Handheld PC,MIT License,2023-06-29 05:43:21+00:00,2022-02-13T10:26:03Z,True,62411,INACTIVE
+justcoding121/titanium-web-proxy,justcoding121,titanium-web-proxy,1984,652,134,A cross-platform asynchronous HTTP(S) proxy server in C#.,MIT License,2023-06-29 02:39:51+00:00,2015-01-05T16:58:51Z,True,7850,INACTIVE
+weidongjian/androidWheelView,weidongjian,androidWheelView,1519,263,20,仿照iOS的滚轮控件，从请吃饭apk反编译出来的,Apache License 2.0,2023-06-29 02:02:36+00:00,2015-09-03T01:17:34Z,True,4352,INACTIVE
+openai/generating-reviews-discovering-sentiment,openai,generating-reviews-discovering-sentiment,1522,378,32,"Code for ""Learning to Generate Reviews and Discovering Sentiment""",MIT License,2023-06-28 23:45:25+00:00,2017-04-06T05:22:46Z,True,313067,INACTIVE
+gravitational/workshop,gravitational,workshop,2029,228,0,"Docker, Kubernetes and Gravity Trainings by Gravitational",Apache License 2.0,2023-06-28 21:45:52+00:00,2016-11-23T19:29:23Z,False,7873,INACTIVE
+gravitational/gravity,gravitational,gravity,1081,109,0,"Kubernetes application deployments for restricted, regulated, or remote environments",Apache License 2.0,2023-06-28 21:41:58+00:00,2018-08-23T20:41:07Z,False,59344,INACTIVE
+sureJiang/MSCrashProtector,sureJiang,MSCrashProtector,2018,490,2,An Global protection scheme..,,2023-06-28 19:28:50+00:00,2019-11-24T08:28:15Z,True,144,INACTIVE
+hope366/Lizzie-improvements,hope366,Lizzie-improvements,31,10,4,Lizzie - Leela Zero Interface,GNU General Public License v3.0,2023-12-31 23:53:35+00:00,2020-07-06T15:03:12Z,True,28080,INACTIVE
+Bondok6/Taste-Food,Bondok6,Taste-Food,15,2,0,"The Taste food web app is our JavaScript capstone project. Taste food is a web application based on an external food API, showing data about Italian foods and we used Used involvement API to record the different user interactions (likes, comments).",,2023-12-31 23:29:44+00:00,2022-01-31T20:50:17Z,True,1097,INACTIVE
+Coirt/Bark,Coirt,Bark,28,4,2,VCVrack Modules,Other,2023-12-31 23:29:39+00:00,2018-02-08T16:13:02Z,True,13373,INACTIVE
+smccloud/pfSense-to-OPNSense-Config-File-Converter,smccloud,pfSense-to-OPNSense-Config-File-Converter,19,2,0,,MIT License,2023-12-31 23:29:23+00:00,2023-12-31T22:53:58Z,True,626,INACTIVE
+desaixie/gait,desaixie,gait,12,1,0,Official code for ICCV 2023 paper: GAIT: Generating Aesthetic Indoor Tours with Deep Reinforcement Learning,,2023-12-31 23:22:14+00:00,2023-08-17T06:50:31Z,True,30066,INACTIVE
+misterblack1/yichuang_crt_board,misterblack1,yichuang_crt_board,40,0,3,Schematic and other info about the Yi Chuang CRT replacement board from 2023,,2023-12-31 23:20:33+00:00,2023-08-10T05:55:40Z,True,5671,INACTIVE
+jefftrull/octothorpe,jefftrull,octothorpe,12,2,0,Source code for a presentation on refactoring C++ while accounting for preprocessor interactions,,2023-12-31 23:05:22+00:00,2016-03-22T06:07:09Z,True,120,INACTIVE
+imranhsayed/tailwind-wordpress-plugin-example,imranhsayed,tailwind-wordpress-plugin-example,46,17,0,An example WordPress plugin for using Tailwind css in Gutenberg editor with webpack and sass,,2023-12-31 22:55:29+00:00,2020-09-15T14:01:22Z,True,185,INACTIVE
+n-r-w/shadow-client,n-r-w,shadow-client,14,1,0,Cloak + WireGuard + Docker + LAN gateway/proxy (client-side),,2023-12-31 22:46:49+00:00,2023-09-07T20:44:59Z,False,23,INACTIVE
+kulamario/ReAmiga-1200-Mouse-USB,kulamario,ReAmiga-1200-Mouse-USB,13,1,2,,,2023-12-31 22:44:44+00:00,2021-03-05T18:28:45Z,True,1656,INACTIVE
+omarbadrani/bot-telegram,omarbadrani,bot-telegram,10,0,0,"The Telegram Weather Bot, powered by Python and Telebot, delivers instant weather insights through OpenWeatherMap API. Greet the bot with `/hi`, explore commands with `/HELP`, and retrieve weather updates with `/WEATHER [City]`.",,2023-12-31 22:41:59+00:00,2023-12-29T22:29:49Z,True,233,INACTIVE
+docpad/docpad-plugin-stylus,docpad,docpad-plugin-stylus,14,9,6,Adds support for the Stylus CSS pre-processor to DocPad,Other,2023-12-31 22:40:13+00:00,2012-10-17T02:03:45Z,True,271,INACTIVE
+grantps/superhelp,grantps,superhelp,27,2,2,Python help that really helps,MIT License,2023-12-31 22:33:29+00:00,2020-05-13T22:52:29Z,True,1695,INACTIVE
+maykbrito/maykbrito.dev-v1,maykbrito,maykbrito.dev-v1,28,7,1,Página pessoal responsiva para exibir e divulgar links interessantes ao seu público,,2023-12-31 22:22:02+00:00,2021-02-15T21:10:10Z,True,251,INACTIVE
+docpad/docpad-plugin-umd,docpad,docpad-plugin-umd,12,3,7,"Wrap specified JavaScript documents in the Universal Module Definition (UMD) allowing them to run in AMD, Require.js, CommonJS/Node.js and Vanilla environments automatically",Other,2023-12-31 22:21:32+00:00,2013-05-29T11:51:34Z,True,215,INACTIVE
+Polymer/koa-node-resolve,Polymer,koa-node-resolve,15,7,16,Koa middleware that transforms Node package specifiers to relative paths,"BSD 3-Clause ""New"" or ""Revised"" License",2023-12-31 22:17:58+00:00,2019-05-10T22:18:43Z,True,359,INACTIVE
+refactorinqq/BridgeBase,refactorinqq,BridgeBase,13,0,0,Base bridge for Minecraft clients,,2023-12-31 22:09:06+00:00,2023-12-31T06:14:43Z,True,160,INACTIVE
+mohammadv184/gopayment,mohammadv184,gopayment,25,3,0,multi gateway payment package for Golang,MIT License,2023-12-31 22:07:04+00:00,2021-12-10T20:21:34Z,True,201,INACTIVE
+alfg/PlaylistParty,alfg,PlaylistParty,22,4,0,:tv: Play Spotify Playlists on Youtube.,,2023-12-31 22:01:33+00:00,2015-07-04T05:22:40Z,False,4394,INACTIVE
+n8bot/Echelons,n8bot,Echelons,16,2,6,Echelons of Deception and Survival — Open-Source Competitive Multiplayer Immersive Sim,Mozilla Public License 2.0,2023-12-31 21:51:22+00:00,2023-02-21T08:39:33Z,True,221,INACTIVE
+somnambulist-tech/accounts-service-skeleton,somnambulist-tech,accounts-service-skeleton,14,1,0,"A basic service providing Accounts, Users, Roles, and Permissions to be used with the other service skeletons",,2023-12-31 21:50:45+00:00,2020-10-04T02:02:58Z,True,720,INACTIVE
+bhakiyakalimuthu/backrunner,bhakiyakalimuthu,backrunner,10,1,0,A simple DEX backrunner arbitrage bot,,2023-12-31 21:49:23+00:00,2023-04-19T21:59:05Z,True,255,INACTIVE
+norbusonam/the-goat-stack,norbusonam,the-goat-stack,10,2,0,"new stack, who this?",,2023-12-31 21:49:14+00:00,2023-12-18T23:56:52Z,True,74,INACTIVE
+lonelytransistor/LauncherAndroidTV,lonelytransistor,LauncherAndroidTV,34,4,0,An overlay-type launcher for AndroidTV,MIT License,2023-12-31 21:46:54+00:00,2023-12-28T18:24:12Z,True,2697,INACTIVE
+ShawnHymel/google-coral-micro-object-detection,ShawnHymel,google-coral-micro-object-detection,10,2,1,,,2023-12-31 21:44:52+00:00,2023-11-12T20:16:29Z,True,63181,INACTIVE
+dougharris/unified_docs_switcher,dougharris,unified_docs_switcher,10,0,7,Browser extension to switch to preferred version of documentation,,2023-12-31 21:43:44+00:00,2020-12-29T23:41:57Z,True,83,INACTIVE
+amezin/amdgpu-tweakd,amezin,amdgpu-tweakd,23,0,2,amdgpu fan speed control and power limit tweak on Linux,GNU General Public License v3.0,2023-12-31 21:41:58+00:00,2018-08-17T21:37:53Z,True,42,INACTIVE
+AlpacaMax/Python-CHIP8-Emulator,AlpacaMax,Python-CHIP8-Emulator,22,9,0,A CHIP-8 Emulator implemented in Python3,MIT License,2023-12-31 21:32:33+00:00,2019-08-23T13:57:29Z,True,11,INACTIVE
+K3ysTr0K3R/CVE-2023-51467-EXPLOIT,K3ysTr0K3R,CVE-2023-51467-EXPLOIT,12,1,1,A PoC exploit for CVE-2023-51467 - Apache OFBiz Authentication Bypass,,2023-12-31 21:29:59+00:00,2023-12-29T17:47:54Z,True,7,INACTIVE
+CocoaPods/metrics.cocoapods.org,CocoaPods,metrics.cocoapods.org,17,3,9,The API for CocoaPods,MIT License,2023-12-31 21:28:10+00:00,2014-04-15T20:40:20Z,True,161,INACTIVE
+Mr-Destructive/django-htmx-chat,Mr-Destructive,django-htmx-chat,27,5,1,Chat Application with Django and HTMX,,2023-12-31 21:22:36+00:00,2023-02-04T16:12:27Z,True,23,INACTIVE
+charliemeyer/yahtzeeql,charliemeyer,yahtzeeql,10,0,0,Yahtzee solver that's mostly SQL,,2023-12-31 21:22:28+00:00,2023-12-23T23:16:59Z,True,5819,INACTIVE
+noraworld/videocommander,noraworld,videocommander,11,3,1,Awesome video shortcuts,MIT License,2023-12-31 21:17:22+00:00,2016-05-03T17:51:55Z,True,1312,INACTIVE
+zikani03/papermaker,zikani03,papermaker,15,0,1,"Simple (progressive) web app for generating examination paper as .docx documents. Built with Go, WASM, and Vue",MIT License,2023-12-31 21:15:28+00:00,2022-11-13T19:22:10Z,True,4643,INACTIVE
+microdotblog/indie-microblogging,microdotblog,indie-microblogging,39,9,0,For drafts of the Indie Microblogging book.,Other,2023-12-31 21:14:36+00:00,2019-07-01T02:42:14Z,True,499,INACTIVE
+troyscribner/stocknews,troyscribner,stocknews,70,21,0,Stocknews integrates Dash and LangChain to create an interactive dashboard for querying LLM models about stock market events. ,MIT License,2023-12-31 23:51:25+00:00,2023-12-28T15:07:05Z,True,15782,INACTIVE
+gg-scm/gg,gg-scm,gg,69,2,27,Git with less typing,Apache License 2.0,2023-12-31 23:27:44+00:00,2018-03-05T16:47:22Z,False,2351,INACTIVE
+brianrho/FPM,brianrho,FPM,117,45,2,Arduino library for the R30x/ZFMxx/FPMxx optical fingerprint sensors,,2023-12-31 23:10:47+00:00,2017-02-09T03:45:18Z,True,19030,INACTIVE
+eiln/avd,eiln,avd,168,10,1,Reverse-engineering the Apple Video Decoder (AVD),MIT License,2023-12-31 22:35:57+00:00,2023-10-15T23:10:49Z,False,1140,INACTIVE
+reidjs/markdown-tweet-scheduler,reidjs,markdown-tweet-scheduler,102,8,9,"Schedule daily tweets from markdown files in your repo, posted via github actions. ",MIT License,2023-12-31 21:53:08+00:00,2021-07-21T14:22:59Z,True,33,INACTIVE
+ehsankamrani/vandaengine,ehsankamrani,vandaengine,51,4,0,Vanda Engine is an open source 3D Game Engine for Windows. It's free for both commercial and personal use. ,MIT License,2023-12-31 21:43:16+00:00,2018-07-11T03:47:31Z,True,785440,INACTIVE
+matthutchinson/videosnap,matthutchinson,videosnap,173,29,12,Simple command line tool to record video and audio from any attached capture device,MIT License,2023-12-31 21:34:49+00:00,2013-08-18T21:47:46Z,False,580,INACTIVE
+kwonoj/cld3-asm,kwonoj,cld3-asm,80,9,2,WebAssembly based Javascript bindings for google Compact Language Detector v3,MIT License,2023-12-31 20:50:24+00:00,2017-08-25T04:58:34Z,False,3637,INACTIVE
+Juerd/tootpick,Juerd,tootpick,75,9,4,"Link target for Mastodon ""share buttons""",GNU Affero General Public License v3.0,2023-12-31 20:48:41+00:00,2022-11-25T00:17:55Z,False,108,INACTIVE
+bdambrosio/llmsearch,bdambrosio,llmsearch,136,23,2,llm enhanced web search,,2023-12-31 20:48:15+00:00,2023-04-18T02:51:35Z,True,427,INACTIVE
+Pictogrammers/Memory,Pictogrammers,Memory,163,9,11,"Memory Icon Set; ideal for use with Sharp Memory Display 2.7""",Other,2023-12-31 20:34:20+00:00,2022-07-17T04:31:34Z,True,833,INACTIVE
+carlfranklin/MAUIAndroidFS,carlfranklin,MAUIAndroidFS,55,8,4,,,2023-12-31 19:51:59+00:00,2023-05-27T00:27:29Z,True,1515,INACTIVE
+rust-marker/marker,rust-marker,marker,150,11,56,An experimental linting interface for Rust. Let's make custom lints a reality,Other,2023-12-31 19:25:58+00:00,2022-02-28T10:39:01Z,True,2382,INACTIVE
+indvd00m/java-ascii-render,indvd00m,java-ascii-render,165,19,12,ASCII renderer in pure java with no external dependencies,Apache License 2.0,2023-12-31 19:03:22+00:00,2016-11-18T15:58:25Z,True,447,INACTIVE
+ysfchn/SamFetch,ysfchn,SamFetch,54,21,2,"A web API to download Samsung firmware easily without headers, authorization or anything that you don't want.",GNU Affero General Public License v3.0,2023-12-31 18:15:59+00:00,2020-11-11T19:12:39Z,False,92,INACTIVE
+sachintha-lk/CRM-laravel,sachintha-lk,CRM-laravel,58,31,1,A Laravel based Booking + CRM system for a fictional salon called Salon Bliss. This project was developed as per the requirements of a Server Side Programming Module. ,,2023-12-31 18:06:47+00:00,2023-03-28T14:32:03Z,True,44290,INACTIVE
+Quillraven/MysticWoods,Quillraven,MysticWoods,56,7,0,"A small RPG example for a YouTube tutorial series using Kotlin, LibGDX, LibKTX and GDX-AI.",,2023-12-31 17:32:15+00:00,2022-05-19T20:08:57Z,True,7802,INACTIVE
+arturolegovich/BypassESU-v9-AIO,arturolegovich,BypassESU-v9-AIO,62,8,0,BypassESU-v9-AIO for Windows 7 x64 & x86,,2023-12-31 17:26:33+00:00,2021-08-29T20:19:26Z,False,21491,INACTIVE
+nobodyisnobody/docs,nobodyisnobody,docs,143,2,0,"various docs (that are interesting, or not, depending on the point of view...)",,2023-12-31 17:26:32+00:00,2022-01-25T07:13:42Z,True,14401,INACTIVE
+overflowy/spongebob-cli,overflowy,spongebob-cli,60,4,0,SpongeBob delivered straight from your terminal,MIT License,2023-12-31 17:22:46+00:00,2023-12-14T23:18:03Z,True,4504,INACTIVE
+prinsss/export-twitter-following-list,prinsss,export-twitter-following-list,102,2,0,Export your Twitter/X's following/followers list like a breeze. (关注列表与关注者列表导出工具),MIT License,2023-12-31 17:20:23+00:00,2023-09-17T00:59:30Z,True,1232,INACTIVE
+hunterjm/hassio-addons,hunterjm,hassio-addons,61,50,18,Control your Xbox One from your Home Assistant device.,MIT License,2023-12-31 17:11:53+00:00,2018-08-11T03:03:20Z,True,73306,INACTIVE
+YuxinDing7/Drink-Order-System,YuxinDing7,Drink-Order-System,83,26,1,饮料点餐系统,,2023-12-31 16:58:17+00:00,2023-09-25T02:00:20Z,True,6172,INACTIVE
+Philogy/meth-weth,Philogy,meth-weth,144,8,0,The most optimized ERC20 & Wrapped Ether implementation.,MIT License,2023-12-31 16:03:03+00:00,2022-11-28T02:07:31Z,True,443,INACTIVE
+DavidBuchanan314/stelf-loader,DavidBuchanan314,stelf-loader,175,9,0,"A stealthy ELF loader - no files, no execve, no RWX",MIT License,2023-12-31 15:56:16+00:00,2022-08-26T17:43:01Z,True,105,INACTIVE
+gaoice/easyexcel-spring-boot-starter,gaoice,easyexcel-spring-boot-starter,118,24,2,使用 @RequestExcel 和 @ResponseExcel 注解轻松上传和下载 Excel 文件,Apache License 2.0,2023-12-31 15:44:01+00:00,2020-03-04T11:04:28Z,True,51,INACTIVE
+vishalparmarr/50-Projects-in-50-Days,vishalparmarr,50-Projects-in-50-Days,75,0,0,This repository is about a frontend basics projects created in HTML CSS and JavaScript,,2023-12-31 15:15:17+00:00,2023-12-29T06:45:07Z,True,1,INACTIVE
+ed-roh/finance-app,ed-roh,finance-app,178,130,2,,,2023-12-31 15:11:18+00:00,2023-03-07T02:18:07Z,True,105,INACTIVE
+jp7io/rails-apz,jp7io,rails-apz,75,8,0,The guide to build a Rails app from a to z.,,2023-12-31 14:54:10+00:00,2015-07-01T22:20:00Z,True,63,INACTIVE
+chrisantonellis/gbtdg,chrisantonellis,gbtdg,91,21,4,Gameboy Tile Data Generator,,2023-12-31 14:49:38+00:00,2013-04-18T14:51:29Z,True,1854,INACTIVE
+olivia-banks/greatness,olivia-banks,greatness,106,5,0,Acheive greatness!,MIT License,2023-12-31 14:42:58+00:00,2021-06-13T06:25:14Z,True,321,INACTIVE
+yousuf64/shift,yousuf64,shift,61,4,1,The fastest HTTP router available for Go.,MIT License,2023-12-31 14:36:13+00:00,2023-02-07T16:02:25Z,True,157,INACTIVE
+conaticus/click,conaticus,click,84,6,2,A fast package manager for NodeJS written in Rust.,GNU General Public License v2.0,2023-12-31 14:15:03+00:00,2023-09-16T14:12:54Z,True,192,INACTIVE
+JuliaDiff/DiffRules.jl,JuliaDiff,DiffRules.jl,74,36,14,A simple shared suite of common derivative definitions,Other,2023-12-31 14:01:38+00:00,2017-08-23T23:58:49Z,True,315,INACTIVE
+nehemiaharchives/bbl,nehemiaharchives,bbl,77,9,6,"Read, search Holy Bible in command line",MIT License,2023-12-31 13:12:36+00:00,2022-01-26T17:46:38Z,True,186243,INACTIVE
+agnostic-apollo/Android-Docs,agnostic-apollo,Android-Docs,228,22,10,This repository provides documentation for random stuff related to the Android operating system.,MIT License,2023-12-31 23:06:00+00:00,2021-12-22T05:12:43Z,True,100,INACTIVE
+tmandry/Swindler,tmandry,Swindler,740,67,30,macOS window management library for Swift,MIT License,2023-12-31 22:55:44+00:00,2015-10-18T23:58:23Z,True,3132,INACTIVE
+loxodes/vna,loxodes,vna,203,35,0,Under development open hardware microwave vector network analyzer,,2023-12-31 22:19:55+00:00,2016-04-22T06:05:59Z,False,39240,INACTIVE
+kubesail/deploy-node-app,kubesail,deploy-node-app,389,18,8,Deploy your node.js app to Kubernetes with a single command. No config required.,MIT License,2023-12-31 22:01:38+00:00,2019-01-29T23:36:32Z,True,2394,INACTIVE
+DefensePointSecurity/threat_note,DefensePointSecurity,threat_note,434,93,46,DPS' Lightweight Investigation Notebook,Apache License 2.0,2023-12-31 20:47:55+00:00,2015-08-24T14:53:55Z,True,5052,INACTIVE
+jpedroschmitz/rocketdocs,jpedroschmitz,rocketdocs,263,90,4,Easy to use Gatsby Theme to create documentation websites ⚡️🔥,MIT License,2023-12-31 19:15:35+00:00,2020-01-16T14:06:48Z,False,1877,INACTIVE
+Boris-Em/ColorKit,Boris-Em,ColorKit,784,90,13,Advanced color manipulation for iOS.,MIT License,2023-12-31 18:02:25+00:00,2020-02-24T21:06:36Z,True,6697,INACTIVE
+renaudcerrato/appengine-maven-repository,renaudcerrato,appengine-maven-repository,219,51,4,"Free Private Maven repositories hosted on Google App-Engine, backed by Google Cloud Storage and deployed in less than 5 minutes.",,2023-12-31 17:29:24+00:00,2016-10-31T19:05:47Z,True,154,INACTIVE
+DavidXanatos/priv10,DavidXanatos,priv10,650,87,34,Privacy tool for windows with a built in firewall,Other,2023-12-31 16:05:07+00:00,2018-12-06T18:05:55Z,True,3260,INACTIVE
+jp7io/laravel-apz,jp7io,laravel-apz,317,47,1,The guide to build a Laravel 5.2 app from a to z.,,2023-12-31 14:53:15+00:00,2015-07-17T20:02:00Z,True,157,INACTIVE
+jedisct1/dnsblast,jedisct1,dnsblast,256,56,3,A simple and stupid load testing tool for DNS resolvers,ISC License,2023-12-31 14:41:02+00:00,2012-05-05T23:36:10Z,True,13,INACTIVE
+logpai/awesome-log-analysis,logpai,awesome-log-analysis,795,127,3,"A list of awesome research on log analysis, anomaly detection, fault localization, and AIOps",MIT License,2023-12-31 14:10:09+00:00,2018-03-09T07:00:46Z,False,135,INACTIVE
+yihong0618/2023,yihong0618,2023,201,24,17,Another year,MIT License,2023-12-31 14:06:40+00:00,2023-01-01T13:34:44Z,True,216464,INACTIVE
+snikulov/google-test-examples,snikulov,google-test-examples,274,77,0,Short example how to use Google Test with CMake project,,2023-12-31 13:56:28+00:00,2011-05-19T11:52:40Z,True,26,INACTIVE
+Danziger/slotjs,Danziger,slotjs,359,107,5,"🎰 Circular slot machine mobile-first SPA built using JavaScript, CSS variables and Emojis!",MIT License,2023-12-31 13:47:51+00:00,2018-12-28T11:38:31Z,True,4411,INACTIVE
+ZzzM/HostsX,ZzzM,HostsX,309,88,0,A lightweight macOS app for updating local hosts,GNU Affero General Public License v3.0,2023-12-31 12:42:23+00:00,2016-02-23T02:25:47Z,True,59076,INACTIVE
+RamiKrispin/deploy-flex-actions,RamiKrispin,deploy-flex-actions,214,26,0,Deploying flexdashboard on Github Pages with Docker and Github Actions,,2023-12-31 12:30:01+00:00,2022-06-27T11:37:58Z,True,30774,INACTIVE
+liuzl/gocc,liuzl,gocc,232,89,7,Golang version OpenCC 繁簡轉換,Apache License 2.0,2023-12-31 12:22:17+00:00,2018-02-16T14:25:20Z,True,86,INACTIVE
+BYTEHACKING-CREATIVE/SPYBOMB,BYTEHACKING-CREATIVE,SPYBOMB,255,31,2,"SPY BOMB  is a tool used to generate various payloads for android,windows,ios,mac and many more it is very user friendly tool.",,2023-12-31 12:19:29+00:00,2020-10-22T05:39:50Z,True,25543,INACTIVE
+vikrantnegi/shopify-code-snippets,vikrantnegi,shopify-code-snippets,256,41,0,A compilation of code snippets for Shopify developers.,MIT License,2023-12-31 11:28:26+00:00,2017-02-14T10:00:54Z,True,17,INACTIVE
+mihaiolteanu/vuiet,mihaiolteanu,vuiet,294,13,0,The music player and explorer for Emacs,GNU General Public License v3.0,2023-12-31 10:53:33+00:00,2020-01-26T21:45:00Z,True,111,INACTIVE
+AhmadRafiee/Docker_training_with_DockerMe,AhmadRafiee,Docker_training_with_DockerMe,505,60,0,The tools and sample needed to learn the Docker,Apache License 2.0,2023-12-31 10:48:25+00:00,2021-08-25T16:02:51Z,True,670,INACTIVE
+yaylinda/scriptable,yaylinda,scriptable,494,103,7,Scripts and widgets for the iOS Scriptable App ,,2023-12-31 10:31:28+00:00,2020-11-01T07:10:40Z,True,25803,INACTIVE
+devartis/passbook,devartis,passbook,298,117,14,Python library to create Apple Passbook (.pkpass) files,MIT License,2023-12-31 10:09:00+00:00,2012-08-27T19:15:00Z,True,109,INACTIVE
+ddimaria/rust-actix-example,ddimaria,rust-actix-example,305,57,10,Example Actix 2.x REST application implementing many features,MIT License,2023-12-31 08:16:38+00:00,2020-02-17T22:53:55Z,True,45,INACTIVE
+Zzh-tju/CIoU,Zzh-tju,CIoU,336,44,15,Distance-IoU Loss: Faster and Better Learning for Bounding Box Regression (AAAI 2020),GNU General Public License v3.0,2023-12-31 07:52:26+00:00,2020-05-03T18:34:51Z,True,10119,INACTIVE
+Zzh-tju/DIoU,Zzh-tju,DIoU,321,50,11,Distance-IoU Loss: Faster and Better Learning for Bounding Box Regression (AAAI 2020),,2023-12-31 07:52:07+00:00,2019-11-18T06:53:45Z,True,6020,INACTIVE
+Zzh-tju/DIoU-darknet,Zzh-tju,DIoU-darknet,311,85,18,Distance-IoU Loss into YOLO v3,GNU General Public License v3.0,2023-12-31 07:51:48+00:00,2019-11-16T07:23:12Z,True,5528,INACTIVE
+5balloons/laravel-smart-ads,5balloons,laravel-smart-ads,317,37,4,"Ads, Banners, Callout Manager and Auto Ad Inserter for Laravel",MIT License,2023-12-31 07:17:56+00:00,2022-12-21T12:07:47Z,True,811,INACTIVE
+daokoder/dao,daokoder,dao,201,19,126,Dao Programming Language,Other,2023-12-31 07:12:34+00:00,2012-06-18T04:04:19Z,True,104350,INACTIVE
+Fafa-DL/Image-Augmentation,Fafa-DL,Image-Augmentation,696,74,6,"Image augmentation for object detection, segmentation and classification",,2023-12-31 05:23:48+00:00,2020-06-04T06:48:15Z,True,27950,INACTIVE
+rikimaru0345/Ceras,rikimaru0345,Ceras,500,56,41,Universal binary serializer for a wide variety of scenarios https://discord.gg/FGaCX4c,MIT License,2023-12-31 04:44:11+00:00,2018-10-03T10:12:24Z,True,1210,INACTIVE
+ChenWu98/cycle-diffusion,ChenWu98,cycle-diffusion,653,36,1,[ICCV 2023] A latent space for stochastic diffusion models,Other,2023-12-31 04:31:33+00:00,2022-10-08T15:06:31Z,True,55019,INACTIVE
+aarowill/base16-alacritty,aarowill,base16-alacritty,297,43,3,Base16 for Alacritty,MIT License,2023-12-31 00:23:19+00:00,2017-02-26T21:03:16Z,True,479,INACTIVE
+ArmDeveloperEcosystem/microphone-library-for-pico,ArmDeveloperEcosystem,microphone-library-for-pico,309,68,9,Capture audio from a microphone on your Raspberry Pi Pico or any RP2040 based board. 🎤,Apache License 2.0,2023-12-30 21:32:19+00:00,2021-05-20T14:40:23Z,True,59,INACTIVE
+huan/docker-wechat,huan,docker-wechat,2333,194,134,DoChat is a Dockerized WeChat (盒装微信) PC Windows Client for Linux,Apache License 2.0,2023-12-31 19:51:08+00:00,2020-02-17T02:16:59Z,True,1303,INACTIVE
+Jays2Kings/DS4Windows,Jays2Kings,DS4Windows,3023,1519,610,"Like those other ds4tools, but sexier",,2023-12-31 19:06:22+00:00,2014-09-01T17:35:46Z,True,9320,INACTIVE
+GoogleChromeLabs/simplehttp2server,GoogleChromeLabs,simplehttp2server,1737,98,6,A simple HTTP/2 server for development,Other,2023-12-31 11:53:37+00:00,2015-10-21T13:09:10Z,False,376,INACTIVE
+SeriousCache/UABE,SeriousCache,UABE,4131,533,217,Asset Bundle Extractor. No longer supported. Consider using https://github.com/nesrak1/UABEA,,2023-12-31 04:40:19+00:00,2015-09-06T16:18:22Z,True,1318,INACTIVE
+lmatteis/torrent-net,lmatteis,torrent-net,1028,40,4,Distributed search engines using BitTorrent and SQLite,Apache License 2.0,2023-12-31 02:12:57+00:00,2017-04-14T17:32:32Z,True,10360,INACTIVE
+twitter/compose-rules,twitter,compose-rules,1387,102,13,Static checks to aid with a healthy adoption of Compose,Other,2023-12-30 22:41:41+00:00,2022-05-25T21:35:12Z,True,2440,INACTIVE
+strawlab/python-pcl,strawlab,python-pcl,2061,694,260,Python bindings to the pointcloud library (pcl),Other,2023-12-30 22:30:45+00:00,2012-05-16T10:26:35Z,True,42274,INACTIVE
+joshiemoore/snakeware,joshiemoore,snakeware,1729,100,30,A free Linux distro with a Python-based userspace,MIT License,2023-12-30 20:29:16+00:00,2020-05-27T23:24:13Z,True,89059,INACTIVE
+tinycthread/tinycthread,tinycthread,tinycthread,1031,128,26,"Small, portable implementation of the C11 threads API",,2023-12-30 20:21:41+00:00,2013-10-28T20:57:13Z,True,113,INACTIVE
+araddon/dateparse,araddon,dateparse,2142,174,63,GoLang Parse many date strings without knowing format in advance.,MIT License,2023-12-30 19:10:51+00:00,2014-04-21T02:55:48Z,False,474,INACTIVE
+mooz/percol,mooz,percol,3329,144,51,adds flavor of interactive filtering to the traditional pipe concept of UNIX shell,,2023-12-30 17:17:12+00:00,2011-02-27T17:08:29Z,True,1162,INACTIVE
+d3/d3-force,d3,d3-force,1962,390,27,Force-directed graph layout using velocity Verlet integration.,ISC License,2023-12-30 16:50:14+00:00,2015-11-03T20:35:53Z,False,687,INACTIVE
+expo/expo-cli,expo,expo-cli,2662,476,0,"Tools for creating, running, and deploying universal Expo and React Native apps",,2023-12-30 13:33:59+00:00,2018-04-10T07:52:58Z,False,131955,INACTIVE
+jhaddix/pentest-bookmarks,jhaddix,pentest-bookmarks,1112,354,4,a collection of handy bookmarks,,2023-12-30 13:29:15+00:00,2015-04-07T22:19:31Z,False,56,INACTIVE
+0x4447/0x4447_product_s3_email,0x4447,0x4447_product_s3_email,3039,163,2,📫 A serverless email server on AWS using S3 and SES,MIT License,2023-12-30 09:46:48+00:00,2019-01-06T21:35:50Z,False,535,INACTIVE
+PacktPublishing/Learn-CUDA-Programming,PacktPublishing,Learn-CUDA-Programming,1246,260,4,"Learn CUDA Programming, published by Packt",MIT License,2023-12-30 08:15:53+00:00,2018-07-10T05:14:55Z,True,70872,INACTIVE
+sivasamyk/logtrail,sivasamyk,logtrail,1394,177,86,"Kibana plugin to view, search & live tail log events",MIT License,2023-12-30 06:37:46+00:00,2016-01-11T20:02:19Z,True,4081,INACTIVE
+launchbadge/realworld-axum-sqlx,launchbadge,realworld-axum-sqlx,1071,103,14,A Rust implementation of the Realworld demo app spec using Axum and SQLx.,GNU Affero General Public License v3.0,2023-12-30 06:13:14+00:00,2021-11-23T02:32:40Z,True,121,INACTIVE
+jakegiltsoff/sassline,jakegiltsoff,sassline,1378,87,17,Set text on the web to a baseline grid with Sass & rems using a responsive modular-scale.,,2023-12-30 02:33:03+00:00,2013-07-18T19:04:25Z,False,297,INACTIVE
+CarlosGS/Cyclone-PCB-Factory,CarlosGS,Cyclone-PCB-Factory,1182,344,6,Cyclone (Circuit Cloner) is a parametric CNC mill design intended for PCB manufacturing.,,2023-12-30 01:44:34+00:00,2013-05-25T12:57:05Z,True,100783,INACTIVE
+cozmo/jsQR,cozmo,jsQR,4010,617,96,"A pure javascript QR code reading library. This library takes in raw images and will locate, extract and parse any QR code found within.",Apache License 2.0,2023-12-29 23:28:24+00:00,2015-12-11T11:23:24Z,False,63256,INACTIVE
+dji-sdk/Tello-Python,dji-sdk,Tello-Python,1436,641,70,This is a collection of python modules that interact with the Ryze Tello drone.,Other,2023-12-29 22:39:51+00:00,2018-07-06T04:08:38Z,False,29081,INACTIVE
+susiai/susi_device,susiai,susi_device,1007,1,0,,,2023-12-29 21:40:06+00:00,2017-11-25T13:59:46Z,True,3,INACTIVE
+google/style-aligned,google,style-aligned,1318,96,18,"Official code for ""Style Aligned Image Generation via Shared Attention""",Apache License 2.0,2023-12-29 21:26:34+00:00,2023-11-20T13:58:14Z,False,16271,INACTIVE
+rosenpin/fading-text-view,rosenpin,fading-text-view,1728,219,2,A TextView that changes its content automatically every few seconds,,2023-12-29 16:56:35+00:00,2016-12-08T17:30:56Z,True,962,INACTIVE
+srevinsaju/guiscrcpy,srevinsaju,guiscrcpy,3040,240,50,A full fledged GUI integration for the award winning open-source android screen mirroring system -- scrcpy located on https://github.com/genymobile/scrcpy/ by @rom1v,GNU General Public License v3.0,2023-12-29 15:32:45+00:00,2019-06-13T12:35:51Z,True,27358,INACTIVE
+uberVU/react-guide,uberVU,react-guide,1187,211,4,React adventures  ,,2023-12-29 15:08:15+00:00,2014-08-07T21:08:43Z,True,10,INACTIVE
+TrustAGI-Lab/Awesome-Graph-Neural-Networks,TrustAGI-Lab,Awesome-Graph-Neural-Networks,2297,383,7,Paper Lists for Graph Neural Networks,,2023-12-29 15:02:47+00:00,2018-12-31T04:36:11Z,True,62,INACTIVE
+tombatossals/angular-leaflet-directive,tombatossals,angular-leaflet-directive,1491,626,133,AngularJS directive to embed an interact with maps managed by Leaflet library,MIT License,2023-12-29 14:11:33+00:00,2012-09-18T08:13:55Z,True,46784,INACTIVE
+thuml/Anomaly-Transformer,thuml,Anomaly-Transformer,1026,274,34,"About Code release for ""Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy"" (ICLR 2022 Spotlight), https://openreview.net/forum?id=LzQQ89U1qm_",MIT License,2023-12-29 11:36:58+00:00,2022-04-22T02:25:58Z,True,27290,INACTIVE
+toidicode/template,toidicode,template,1051,467,4,Share 100 templates HTML5 CSS3 for developer or beginner,,2023-12-29 08:52:29+00:00,2017-11-27T12:21:23Z,True,1000979,INACTIVE
+GerevAI/gerev,GerevAI,gerev,2813,179,26,🧠 AI-powered enterprise search engine 🔎,MIT License,2023-12-29 08:20:26+00:00,2023-03-05T07:13:14Z,True,7143,INACTIVE
+rtomayko/tilt,rtomayko,tilt,1938,227,7,Generic interface to multiple Ruby template engines,Other,2023-12-29 08:13:39+00:00,2009-01-29T13:49:29Z,False,984,INACTIVE
+AliyunContainerService/gpushare-scheduler-extender,AliyunContainerService,gpushare-scheduler-extender,1531,316,111,GPU Sharing Scheduler for Kubernetes Cluster,Apache License 2.0,2023-12-29 07:04:43+00:00,2019-02-18T03:44:41Z,True,5786,INACTIVE
+mkchoi212/fac,mkchoi212,fac,1857,50,9,Easy-to-use CUI for fixing git conflicts,MIT License,2023-12-29 06:03:51+00:00,2017-12-29T19:11:45Z,True,1493,INACTIVE

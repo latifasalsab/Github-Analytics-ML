@@ -1,0 +1,33 @@
+{
+  "features": [
+    "velocity_stability",
+    "has_readme",
+    "has_contributing",
+    "has_coc",
+    "has_license",
+    "has_description",
+    "stars",
+    "forks_count",
+    "open_issues_count",
+    "avg_issue_close_time"
+  ],
+  "best_params": {
+    "subsample": 0.9,
+    "n_estimators": 500,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "max_depth": 3,
+    "learning_rate": 0.05
+  },
+  "cv_r2_mean": 0.9928,
+  "test_r2": 0.9935,
+  "test_rmse": 0.8445,
+  "test_mae": 0.6119,
+  "score_components": {
+    "community_score": 0.3,
+    "popularity_score": 0.25,
+    "issue_score": 0.25,
+    "velocity_score": 0.2
+  }
+}
